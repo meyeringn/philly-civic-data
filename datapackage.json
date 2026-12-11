@@ -1,0 +1,984 @@
+{
+  "profile": "tabular-data-package",
+  "name": "philly-civic-data",
+  "title": "Philly Civic Data Commons",
+  "description": "Open, versioned civic datasets from Nico Meyering's Philadelphia tools, with a data dictionary and automatic checks.",
+  "homepage": "https://meyeringn.github.io/philly-civic-data/",
+  "contributors": [
+    {
+      "title": "Nico Meyering",
+      "role": "author",
+      "path": "https://github.com/meyeringn"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "open-door-index",
+      "path": "data/open-door-index/findings.csv",
+      "title": "Open Door Index: meeting-access findings",
+      "description": "Whether City Council and ten Philadelphia city boards document nine practices that let Disabled residents take part in public meetings. One row per public body per practice, each with the finding and the sources it rests on.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 25379,
+      "hash": "sha256:e554fe153477e2e3e6771f1058acb2b382ffc027ee5c48fa3e8b6d399e0d4001",
+      "sources": [
+        {
+          "title": "Open Door Index",
+          "path": "https://meyeringn.github.io/open-door-index/"
+        },
+        {
+          "title": "Source file",
+          "path": "https://meyeringn.github.io/open-door-index/data/open-door-index.csv"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "body_id",
+            "type": "string",
+            "description": "Short id for the public body.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "body",
+            "type": "string",
+            "description": "Name of the public body. Official names are kept as published.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "practice_id",
+            "type": "string",
+            "description": "Short id for the practice.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "practice",
+            "type": "string",
+            "description": "The meeting-access practice checked.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "What the body's own published materials show. Only \"Met\" counts toward a score; \"Partial\" is shown but not counted.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Met",
+                "Partial",
+                "Not found",
+                "Not yet audited"
+              ]
+            }
+          },
+          {
+            "name": "finding",
+            "type": "string",
+            "description": "What the check found, in plain words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sources",
+            "type": "string",
+            "description": "The pages the finding rests on, separated by spaces.",
+            "constraints": {
+              "required": true,
+              "pattern": "^https://\\S+( https://\\S+)*$"
+            }
+          },
+          {
+            "name": "checked",
+            "type": "date",
+            "description": "Date the finding was last checked.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "body_id",
+          "practice_id"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "septa-elevator-outages",
+      "path": "data/septa-elevator/outages.csv",
+      "title": "SEPTA elevator outages log",
+      "description": "Every elevator outage seen in SEPTA's public elevator outage feed since November 30, 2026, which keeps no history of its own. One row per outage. Times are UTC. Checks run hours apart, not continuously, so the true start and end of an outage fall between the times recorded.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 10072,
+      "hash": "sha256:236d2fa7b22eecb81ab0bd441925630c922922b7607a073b372bd5b79f2c8960",
+      "sources": [
+        {
+          "title": "Elevator Watch (UpLift)",
+          "path": "https://meyeringn.github.io/uplift-transit/elevator-watch/"
+        },
+        {
+          "title": "Source file",
+          "path": "https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/outages.csv"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "MIT",
+          "title": "MIT License",
+          "path": "https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "outage_id",
+            "type": "string",
+            "description": "Line, station and elevator, joined with \" | \". The same elevator can have several outages.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "line",
+            "type": "string",
+            "description": "SEPTA line, as SEPTA names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "station",
+            "type": "string",
+            "description": "Station, as SEPTA names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "elevator",
+            "type": "string",
+            "description": "Which elevator, as SEPTA describes it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "message",
+            "type": "string",
+            "description": "SEPTA's access message for riders, as published."
+          },
+          {
+            "name": "alternate_url",
+            "type": "string",
+            "description": "SEPTA's page of alternate routes for this line.",
+            "constraints": {
+              "pattern": "^https://\\S+( https://\\S+)*$"
+            }
+          },
+          {
+            "name": "first_seen_utc",
+            "type": "datetime",
+            "description": "First check that saw this outage. For outages already under way when logging began, the real start is earlier.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "last_confirmed_out_utc",
+            "type": "datetime",
+            "description": "Last check that still saw it out.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "resolved_seen_utc",
+            "type": "datetime",
+            "description": "First check that saw it back in service. Empty while it is still out. The return happened between last_confirmed_out_utc and this time."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "\"open\" if it was out at the last check, otherwise \"resolved\".",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "open",
+                "resolved"
+              ]
+            }
+          },
+          {
+            "name": "out_before_logging_began",
+            "type": "string",
+            "description": "\"yes\" if it was already out at the first check on November 30, 2026.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "outage_id",
+          "first_seen_utc"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "septa-elevator-coverage",
+      "path": "data/septa-elevator/coverage.csv",
+      "title": "SEPTA elevator log: daily check-ins",
+      "description": "One row per daily check-in of the SEPTA elevator logger, so gaps in logging are visible. Read with the outages log.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 427,
+      "hash": "sha256:10fae50b2ed0f5d12fea26f8381bb7e5c68241341d6a7beea23571e8a33e7953",
+      "sources": [
+        {
+          "title": "Elevator Watch (UpLift)",
+          "path": "https://meyeringn.github.io/uplift-transit/elevator-watch/"
+        },
+        {
+          "title": "Source file",
+          "path": "https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/coverage.csv"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "MIT",
+          "title": "MIT License",
+          "path": "https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "checked_utc",
+            "type": "datetime",
+            "description": "When the logger checked SEPTA's feed (UTC).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "elevators_out",
+            "type": "integer",
+            "description": "Elevators listed as out at that check.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "septa_updated",
+            "type": "string",
+            "description": "The feed's own last-updated time, exactly as SEPTA gives it."
+          }
+        ],
+        "primaryKey": [
+          "checked_utc"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "climate-burden-index",
+      "path": "data/climate-burden-index/tracts.csv",
+      "title": "Climate Burden Index: Philadelphia census tracts",
+      "description": "A 0 to 100 climate-burden score for every Philadelphia census tract, built from CDC/ATSDR Environmental Justice Index 2024 and Social Vulnerability Index 2022, ranked against U.S. tracts with residents. Higher means more burden. Tracts with too few residents have no score and say why.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 51070,
+      "hash": "sha256:8d1b4352c69f7adfcf7ed98322cc133d34f710d4d556018b568b32c819f36825",
+      "sources": [
+        {
+          "title": "Climate Burden Index",
+          "path": "https://meyeringn.github.io/climate-burden-index/"
+        },
+        {
+          "title": "Source file",
+          "path": "https://meyeringn.github.io/climate-burden-index/data/cbi-philadelphia.json"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "MIT",
+          "title": "MIT License",
+          "path": "https://github.com/meyeringn/climate-burden-index/blob/main/LICENSE"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "geoid",
+            "type": "string",
+            "description": "11-digit census tract id (2020 boundaries).",
+            "constraints": {
+              "required": true,
+              "pattern": "^42101\\d{6}$"
+            }
+          },
+          {
+            "name": "tract",
+            "type": "string",
+            "description": "Census tract name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "neighborhood",
+            "type": "string",
+            "description": "Neighborhood the tract is mostly in. Neighborhood names come from Philadelphia Neighborhoods by Abaca Labs (formerly Azavea), CC BY 4.0, via OpenDataPhilly."
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Residents counted in the tract.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "description": "Climate burden score, 0 to 100. Higher means more burden. Empty when there is not enough data.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "tier",
+            "type": "string",
+            "description": "Burden tier from the score.",
+            "constraints": {
+              "enum": [
+                "Critical",
+                "High",
+                "Elevated",
+                "Moderate",
+                "Lower"
+              ]
+            }
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Why a tract has no score."
+          },
+          {
+            "name": "primary_driver",
+            "type": "string",
+            "description": "The component ranked highest nationally for this tract."
+          },
+          {
+            "name": "local_driver",
+            "type": "string",
+            "description": "The component that sets this tract apart within Philadelphia."
+          },
+          {
+            "name": "social_vulnerability",
+            "type": "number",
+            "description": "Social vulnerability component (weight 25%), national percentile.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "heat_exposure",
+            "type": "number",
+            "description": "Heat exposure component (weight 22%), national percentile.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "flood_risk",
+            "type": "number",
+            "description": "Flood risk component (weight 20%), national percentile.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "air_quality",
+            "type": "number",
+            "description": "Air quality burden component (weight 18%), national percentile.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "housing_instability",
+            "type": "number",
+            "description": "Housing instability component (weight 15%), national percentile.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "percent_disabled",
+            "type": "number",
+            "description": "Percent of residents with a disability (context, as published by CDC/ATSDR; not part of the score).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "percent_minority",
+            "type": "number",
+            "description": "Percent of residents who are racial or ethnic minorities (context, as published by CDC/ATSDR).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "percent_below_200pct_poverty",
+            "type": "number",
+            "description": "Percent of residents below 200% of the poverty line (context).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "extreme_heat_days",
+            "type": "number",
+            "description": "Extreme heat days (context, as published by CDC/ATSDR).",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "geoid"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "dcvi",
+      "path": "data/dcvi/tracts.csv",
+      "title": "Disability Climate Vulnerability Index: Philadelphia census tracts",
+      "description": "A 0 to 100 score for every Philadelphia census tract that puts disability first: disability prevalence, climate hazard exposure and adaptive capacity, with the percentile behind each input. Higher means more vulnerable. Tracts with too few residents have no score and say why.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 63300,
+      "hash": "sha256:256633ff5e8619448bcf7653fd0b5c4a1eced8bda6b0f284f0985267c9e88d1d",
+      "sources": [
+        {
+          "title": "DCVI",
+          "path": "https://meyeringn.github.io/dcvi/"
+        },
+        {
+          "title": "Source file",
+          "path": "https://meyeringn.github.io/dcvi/data/dcvi-philadelphia.csv"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "MIT",
+          "title": "MIT License",
+          "path": "https://github.com/meyeringn/dcvi/blob/main/LICENSE"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "geoid",
+            "type": "string",
+            "description": "11-digit census tract id (2020 boundaries).",
+            "constraints": {
+              "required": true,
+              "pattern": "^42101\\d{6}$"
+            }
+          },
+          {
+            "name": "tract",
+            "type": "string",
+            "description": "Census tract name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "neighborhood",
+            "type": "string",
+            "description": "Neighborhood the tract is mostly in. Neighborhood names come from Philadelphia Neighborhoods by Abaca Labs (formerly Azavea), CC BY 4.0, via OpenDataPhilly."
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Residents counted in the tract.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "dcvi",
+            "type": "number",
+            "description": "DCVI score, 0 to 100. Higher means more vulnerable. Empty when there is not enough data.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "tier",
+            "type": "string",
+            "description": "Vulnerability tier from the score.",
+            "constraints": {
+              "enum": [
+                "Critical",
+                "High",
+                "Moderate",
+                "Low",
+                "Minimal"
+              ]
+            }
+          },
+          {
+            "name": "DPS",
+            "type": "number",
+            "description": "Disability Prevalence Score, 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "CHES",
+            "type": "number",
+            "description": "Climate Hazard Exposure Score, 0 to 100.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "ACS",
+            "type": "number",
+            "description": "Adaptive Capacity Score, 0 to 100 (higher = less capacity, more vulnerable). Not the American Community Survey.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Why a tract has no score."
+          },
+          {
+            "name": "pct_any_disability",
+            "type": "number",
+            "description": "Percent of residents with any disability (ACS).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pct_ambulatory",
+            "type": "number",
+            "description": "Percent of residents with ambulatory difficulty (ACS).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pct_self_care",
+            "type": "number",
+            "description": "Percent of residents with self-care difficulty (ACS).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pct_independent_living",
+            "type": "number",
+            "description": "Percent of residents with independent living difficulty (ACS).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pct_disability_poverty",
+            "type": "number",
+            "description": "Percent of Disabled residents below the poverty line (ACS).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "cooling_km",
+            "type": "number",
+            "description": "Straight-line distance in km from the tract center to the nearest cooling site or Free Library branch.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "er_km",
+            "type": "number",
+            "description": "Straight-line distance in km from the tract center to the nearest emergency room.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "pctl_any_disability",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for any disability, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_ambulatory",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for ambulatory difficulty, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_self_care",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for self-care difficulty, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_independent_living",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for independent living difficulty, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_disability_poverty",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for Disabled residents below poverty, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_heat_eal",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for heat wave expected annual loss (FEMA National Risk Index), as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_flood_eal",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for flood expected annual loss (FEMA National Risk Index), as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_wildfire_risk",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for wildfire risk (FEMA National Risk Index), as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_winter_risk",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for winter weather risk (FEMA National Risk Index), as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_no_vehicle",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for households with no vehicle, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_cooling_distance",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for distance to the nearest cooling site, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_er_distance",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for distance to the nearest emergency room, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_no_internet",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for households without internet, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_renters",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for renter households, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "pctl_uninsured",
+            "type": "integer",
+            "description": "Percentile (0 to 100) for residents without health insurance, as used in the DCVI score. Higher means more vulnerable.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ],
+        "primaryKey": [
+          "geoid"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "philly-2050-scoreboard",
+      "path": "data/philly-2050-scoreboard/goals.csv",
+      "title": "Philly 2050 Scoreboard: City climate goals",
+      "description": "Every climate goal in the City of Philadelphia's own plans, with its deadline, the latest published number, an independent check of progress, and the City's own rating where it gives one. One row per goal.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7739,
+      "hash": "sha256:73b77f77b2b14faf2130441bccb8af97a3be963c83be641b193353a8e96efb38",
+      "sources": [
+        {
+          "title": "Philly 2050 Scoreboard",
+          "path": "https://meyeringn.github.io/philly-2050-scoreboard/"
+        },
+        {
+          "title": "Source file",
+          "path": "https://meyeringn.github.io/philly-2050-scoreboard/data/scoreboard.csv"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Short id for the goal.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Area of the goal.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "citywide",
+                "city_ops",
+                "jobs",
+                "nature",
+                "resilience",
+                "transport",
+                "waste"
+              ]
+            }
+          },
+          {
+            "name": "goal",
+            "type": "string",
+            "description": "The goal in plain words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "deadline",
+            "type": "integer",
+            "description": "Year the goal is due.",
+            "constraints": {
+              "required": true,
+              "minimum": 2020,
+              "maximum": 2100
+            }
+          },
+          {
+            "name": "scoreboard_check",
+            "type": "string",
+            "description": "The scoreboard's own check of progress.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "on_track",
+                "behind",
+                "mixed",
+                "in_progress",
+                "done",
+                "not_reported",
+                "cannot_check"
+              ]
+            }
+          },
+          {
+            "name": "city_says",
+            "type": "string",
+            "description": "The City's own rating, only where the City gives one.",
+            "constraints": {
+              "enum": [
+                "on_track",
+                "needs_improvement"
+              ]
+            }
+          },
+          {
+            "name": "latest",
+            "type": "string",
+            "description": "The latest published number, in plain words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "latest_year",
+            "type": "integer",
+            "description": "Year the latest number describes.",
+            "constraints": {
+              "minimum": 2000,
+              "maximum": 2100
+            }
+          },
+          {
+            "name": "needed_pct_of_way",
+            "type": "number",
+            "description": "How far along the goal should be by now if progress were even, as a percent of the way.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "actual_pct_of_way",
+            "type": "number",
+            "description": "How far along it actually is, as a percent of the way."
+          },
+          {
+            "name": "checked",
+            "type": "date",
+            "description": "Date the goal was last checked.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sources",
+            "type": "string",
+            "description": "The pages the latest number comes from, separated by spaces.",
+            "constraints": {
+              "required": true,
+              "pattern": "^https://\\S+( https://\\S+)*$"
+            }
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

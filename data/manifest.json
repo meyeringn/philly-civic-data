@@ -1,0 +1,59 @@
+{
+  "datasets": {
+    "open-door-index": {
+      "file": "data/open-door-index/findings.csv",
+      "rows": 99,
+      "bytes": 25379,
+      "sha256": "e554fe153477e2e3e6771f1058acb2b382ffc027ee5c48fa3e8b6d399e0d4001",
+      "source": "https://meyeringn.github.io/open-door-index/data/open-door-index.csv",
+      "checked_utc": "2026-12-11T11:55:13Z",
+      "changed_utc": "2026-12-11T11:55:13Z"
+    },
+    "septa-elevator-outages": {
+      "file": "data/septa-elevator/outages.csv",
+      "rows": 33,
+      "bytes": 10072,
+      "sha256": "236d2fa7b22eecb81ab0bd441925630c922922b7607a073b372bd5b79f2c8960",
+      "source": "https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/outages.csv",
+      "checked_utc": "2026-12-11T11:55:13Z",
+      "changed_utc": "2026-12-11T11:55:13Z"
+    },
+    "septa-elevator-coverage": {
+      "file": "data/septa-elevator/coverage.csv",
+      "rows": 9,
+      "bytes": 427,
+      "sha256": "10fae50b2ed0f5d12fea26f8381bb7e5c68241341d6a7beea23571e8a33e7953",
+      "source": "https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/coverage.csv",
+      "checked_utc": "2026-12-11T11:55:13Z",
+      "changed_utc": "2026-12-11T11:55:13Z"
+    },
+    "climate-burden-index": {
+      "file": "data/climate-burden-index/tracts.csv",
+      "rows": 408,
+      "bytes": 51070,
+      "sha256": "8d1b4352c69f7adfcf7ed98322cc133d34f710d4d556018b568b32c819f36825",
+      "source": "https://meyeringn.github.io/climate-burden-index/data/cbi-philadelphia.json",
+      "checked_utc": "2026-12-11T11:55:13Z",
+      "changed_utc": "2026-12-11T11:55:13Z"
+    },
+    "dcvi": {
+      "file": "data/dcvi/tracts.csv",
+      "rows": 408,
+      "bytes": 63300,
+      "sha256": "256633ff5e8619448bcf7653fd0b5c4a1eced8bda6b0f284f0985267c9e88d1d",
+      "source": "https://meyeringn.github.io/dcvi/data/dcvi-philadelphia.csv",
+      "checked_utc": "2026-12-11T11:55:13Z",
+      "changed_utc": "2026-12-11T11:55:13Z"
+    },
+    "philly-2050-scoreboard": {
+      "file": "data/philly-2050-scoreboard/goals.csv",
+      "rows": 14,
+      "bytes": 7739,
+      "sha256": "73b77f77b2b14faf2130441bccb8af97a3be963c83be641b193353a8e96efb38",
+      "source": "https://meyeringn.github.io/philly-2050-scoreboard/data/scoreboard.csv",
+      "checked_utc": "2026-12-11T11:55:13Z",
+      "changed_utc": "2026-12-11T11:55:13Z"
+    }
+  },
+  "checked_utc": "2026-12-11T11:55:13Z"
+}

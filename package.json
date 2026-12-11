@@ -1,0 +1,13 @@
+{
+  "name": "philly-civic-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open, versioned civic datasets about Philadelphia, with a data dictionary and automatic checks.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "sync": "node scripts/sync.mjs && node scripts/build.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "license": "MIT"
+}
