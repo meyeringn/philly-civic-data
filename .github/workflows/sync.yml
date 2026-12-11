@@ -1,0 +1,50 @@
+name: Sync datasets
+
+# Every day, fetch each dataset from its source tool, check every row, rebuild the generated
+# files, and commit only if a dataset actually changed. A dataset that fails its checks keeps
+# its old copy; the other datasets still update, and the run is marked failed so it's noticed.
+
+on:
+  schedule:
+    - cron: "41 10 * * *"   # every day, 5:41am Eastern (10:41 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Fetch and check every dataset
+        id: sync
+        run: node scripts/sync.mjs && echo "ok=true" >> "$GITHUB_OUTPUT" || echo "ok=false" >> "$GITHUB_OUTPUT"
+      - name: Commit only if a dataset changed
+        run: |
+          if git diff --quiet -- 'data/**/*.csv'; then
+            echo "No dataset changed."
+            git checkout -- data/manifest.json
+            exit 0
+          fi
+          node scripts/build.mjs
+          npm test
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data datapackage.json DATA_DICTIONARY.md index.html README.md
+          git commit -m "Data sync: $(git diff --cached --name-only -- 'data/**/*.csv' | sed 's#data/##; s#/.*##' | sort -u | paste -sd, -) ($(date -u +%Y-%m-%d))"
+          git pull --rebase --quiet origin main
+          git push origin HEAD:main
+      - name: Flag a dataset that failed its checks
+        if: steps.sync.outputs.ok != 'true'
+        run: |
+          echo "::error::At least one dataset failed its checks and kept its old copy. See the 'Fetch and check' step."
+          exit 1

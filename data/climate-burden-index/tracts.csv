@@ -1,0 +1,409 @@
+geoid,tract,neighborhood,population,score,tier,reason,primary_driver,local_driver,social_vulnerability,heat_exposure,flood_risk,air_quality,housing_instability,percent_disabled,percent_minority,percent_below_200pct_poverty,extreme_heat_days
+42101000101,Census Tract 1.01,Old City,1947,15.5,Lower,,Air Quality,Air Quality,8,40,0,92,34,9.4,21.3,5.0333,10
+42101000102,Census Tract 1.02,Old City,2897,21,Moderate,,Air Quality,Air Quality,13,46,0,93,35,5.7,13.4,8.8881,10
+42101000200,Census Tract 2,Chinatown,3486,66.6,High,,Air Quality,Air Quality,77,43,0,93,72,7.4,60.6,25.3408,10.2
+42101000300,Census Tract 3,Logan Square,3914,72,High,,Flood Risk,Flood Risk,38,35,96,91,44,8.4,43.3,13.7168,10.4
+42101000401,Census Tract 4.01,Logan Square,2675,88.2,Critical,,Flood Risk,Flood Risk,55,44,96,90,72,16.1,45.1,26.494,10.4
+42101000403,Census Tract 4.03,Logan Square,1047,3.7,Lower,,Air Quality,Air Quality,3,26,0,91,4,10.6,22.6,14.8997,10.4
+42101000404,Census Tract 4.04,Logan Square,3130,14.8,Lower,,Air Quality,Air Quality,10,51,0,91,15,14.7,21.7,11.0897,10.4
+42101000500,Census Tract 5,Center City East,3057,55.1,Elevated,,Air Quality,Air Quality,69,28,0,91,71,13.5,64.1,30.8686,10.4
+42101000600,Census Tract 6,Washington Square West,1536,37.2,Moderate,,Air Quality,Air Quality,30,43,0,90,63,8.4,41,13.5604,10.4
+42101000701,Census Tract 7.01,Rittenhouse,1807,19.9,Lower,,Air Quality,Air Quality,17,43,0,89,34,3.4,23.2,20.4127,10.4
+42101000702,Census Tract 7.02,Rittenhouse,2248,72.5,High,,Flood Risk,Flood Risk,27,55,96,89,35,2.2,50.5,13.8345,10.4
+42101000801,Census Tract 8.01,Rittenhouse,1735,71.1,High,,Flood Risk,Flood Risk,6,55,96,88,67,3.9,28.1,19.8366,10.4
+42101000803,Census Tract 8.03,Rittenhouse,2998,48.9,Elevated,,Air Quality,Air Quality,39,60,0,89,60,7,22.5,21.5882,10.4
+42101000805,Census Tract 8.05,Rittenhouse,2582,35.1,Moderate,,Air Quality,Heat Exposure,22,68,0,89,37,11.1,27.5,9.2715,10.4
+42101000806,Census Tract 8.06,Rittenhouse,2253,19.1,Lower,,Air Quality,Air Quality,14,59,0,89,13,8.3,21.4,16.1562,10.4
+42101000901,Census Tract 9.01,Washington Square West,2166,70.3,High,,Housing Instability,Housing Instability,60,61,0,89,91,10.6,39.8,38.3656,10.4
+42101000902,Census Tract 9.02,Washington Square West,2736,31.9,Moderate,,Air Quality,Air Quality,55,33,0,90,23,19.2,29.6,24.6417,10.2
+42101001001,Census Tract 10.01,Society Hill,2717,27.9,Moderate,,Air Quality,Air Quality,15,49,0,90,54,8.6,9.1,12.2561,10
+42101001002,Census Tract 10.02,Society Hill,3583,24.4,Moderate,,Air Quality,Air Quality,16,56,0,90,30,9.6,14.3,10.8328,10
+42101001101,Census Tract 11.01,Washington Square West,4598,66.9,High,,Housing Instability,Housing Instability,54,59,0,89,92,14,41,35.1396,10.4
+42101001102,Census Tract 11.02,Washington Square West,2722,25.6,Moderate,,Air Quality,Air Quality,19,58,0,89,27,11.1,25.2,8.2901,10.2
+42101001201,Census Tract 12.01,Fitler Square,4323,73.2,High,,Flood Risk,Flood Risk,8,66,96,88,55,2.7,20.7,12.1731,10.4
+42101001203,Census Tract 12.03,Rittenhouse,1949,24.5,Moderate,,Air Quality,Heat Exposure,13,67,0,89,20,5,25.7,11.5404,10.4
+42101001204,Census Tract 12.04,Rittenhouse,3134,44.1,Elevated,,Air Quality,Air Quality,29,62,0,89,59,5.8,19.2,18.3581,10.4
+42101001301,Census Tract 13.01,Graduate Hospital,1867,11.2,Lower,,Air Quality,,10,53,0,87,1,12.5,54.7,13.7653,10.4
+42101001302,Census Tract 13.02,Graduate Hospital,4762,47.9,Elevated,,Flood Risk,Flood Risk,9,38,96,87,12,3.9,27.6,8.9458,10.4
+42101001400,Census Tract 14,Graduate Hospital,4001,34.4,Moderate,,Air Quality,Air Quality,34,49,0,89,42,9.2,35.9,20.2449,10.4
+42101001500,Census Tract 15,Hawthorne,3251,33,Moderate,,Air Quality,Air Quality,28,36,0,89,66,6.8,33.7,11.6702,10.2
+42101001600,Census Tract 16,Queen Village,2428,12.8,Lower,,Air Quality,Air Quality,1,60,0,90,9,5,14.2,10.7084,10
+42101001700,Census Tract 17,Queen Village,2978,19.6,Lower,,Air Quality,Air Quality,7,53,0,90,35,4.1,29.6,8.6299,10
+42101001800,Census Tract 18,Hawthorne,3300,10.3,Lower,,Air Quality,Air Quality,4,50,0,89,8,4.5,26.7,9.2727,10.2
+42101001900,Census Tract 19,Graduate Hospital,3643,14.1,Lower,,Air Quality,,22,30,0,88,25,9.8,43.4,21.4109,10.4
+42101002000,Census Tract 20,Point Breeze,2028,18.6,Lower,,Air Quality,,22,52,0,87,10,16.4,65.3,21.3366,10.4
+42101002100,Census Tract 21,Point Breeze,2363,20.2,Moderate,,Air Quality,,20,50,0,88,20,8.3,55.9,21.4557,10.4
+42101002200,Census Tract 22,Point Breeze,2418,66.8,High,,Air Quality,Housing Instability,68,52,0,88,79,9.8,62.1,38.2278,10.4
+42101002300,Census Tract 23,Passyunk Square,2971,39.9,Moderate,,Air Quality,,46,62,0,87,20,14.5,28.6,25.8498,10.4
+42101002400,Census Tract 24,Bella Vista,4707,37.1,Moderate,,Air Quality,,39,56,0,88,32,12.5,26.2,25.5789,10.2
+42101002500,Census Tract 25,Queen Village,4349,59.4,Elevated,,Air Quality,Social Vulnerability,79,37,0,88,60,17,42.6,37.0302,10
+42101002701,Census Tract 27.01,Dickinson Narrows,3821,41.6,Elevated,,Air Quality,,45,50,0,88,42,11,35.6,25.6215,9.2
+42101002702,Census Tract 27.02,Pennsport,4407,35.4,Moderate,,Air Quality,,32,54,0,88,41,13.7,24.5,13.2743,9.2
+42101002801,Census Tract 28.01,Dickinson Narrows,4234,77,High,,Air Quality,Housing Instability,82,61,0,88,82,15.5,54.1,40.529,9.2
+42101002802,Census Tract 28.02,East Passyunk,5720,67.3,High,,Air Quality,Housing Instability,72,51,0,88,77,15.6,39.3,39.352,9.4
+42101002900,Census Tract 29,Passyunk Square,3891,38.9,Moderate,,Air Quality,Heat Exposure,21,67,0,88,51,8.8,29.9,17.322,10
+42101003001,Census Tract 30.01,Newbold,3431,73.3,High,,Air Quality,Heat Exposure,75,69,0,87,67,17.9,69.4,43.2069,10
+42101003002,Census Tract 30.02,Point Breeze,3171,32.1,Moderate,,Air Quality,,43,54,0,87,14,13.8,65.7,38.7259,10
+42101003100,Census Tract 31,Point Breeze,5017,68.1,High,,Air Quality,Social Vulnerability,77,55,0,87,67,20.5,70.8,30.277,10
+42101003200,Census Tract 32,Point Breeze,4196,53.9,Elevated,,Air Quality,,72,64,0,86,17,12,80.3,40.1701,10
+42101003300,Census Tract 33,Grays Ferry,6286,97.1,Critical,,Flood Risk,Flood Risk,87,59,96,85,82,14.2,67.9,49.5227,10
+42101003600,Census Tract 36,Grays Ferry,6915,79.8,High,,Social Vulnerability,Social Vulnerability,93,58,0,86,80,30.8,82.7,56.3203,10
+42101003701,Census Tract 37.01,West Passyunk,5396,64.3,High,,Air Quality,Heat Exposure,60,72,0,87,57,11.9,76.6,50.13,10
+42101003702,Census Tract 37.02,West Passyunk,3742,81.5,Critical,,Housing Instability,Housing Instability,86,62,0,87,93,9.5,72.1,35.3287,10
+42101003800,Census Tract 38,Girard Estates,3851,34.2,Moderate,,Air Quality,Heat Exposure,32,71,0,86,16,10.8,15.5,14.2041,10
+42101003901,Census Tract 39.01,Newbold,5813,61.5,High,,Air Quality,Heat Exposure,60,69,0,87,52,13.6,37.2,25.7662,10
+42101003902,Census Tract 39.02,Girard Estates,5419,41.1,Elevated,,Air Quality,Heat Exposure,26,71,0,86,46,12.8,11.9,25.9642,10
+42101004001,Census Tract 40.01,Lower Moyamensing,4029,58.6,Elevated,,Air Quality,,64,64,0,88,44,13.2,28.1,39.712,10
+42101004002,Census Tract 40.02,Lower Moyamensing,5272,51.5,Elevated,,Air Quality,Heat Exposure,41,71,0,87,49,16.6,26.1,16.4264,10
+42101004101,Census Tract 41.01,Lower Moyamensing,5001,72.1,High,,Social Vulnerability,Social Vulnerability,90,46,0,88,72,11.7,67.8,30.8338,9.2
+42101004103,Census Tract 41.03,Lower Moyamensing,5000,81,Critical,,Housing Instability,Housing Instability,80,65,0,88,96,8.3,83.2,57.4598,9.2
+42101004104,Census Tract 41.04,Lower Moyamensing,3697,75.7,High,,Air Quality,Housing Instability,75,67,0,88,79,15.6,64.6,45.2529,9.2
+42101004201,Census Tract 42.01,Whitman,4916,63.7,High,,Air Quality,Housing Instability,57,64,0,88,71,18,41.2,45.24,9.2
+42101004202,Census Tract 42.02,Whitman,5522,78,High,,Social Vulnerability,Social Vulnerability,88,63,0,88,70,12.6,39.1,46.3648,9.2
+42101005400,Census Tract 54,Eastwick,1739,95.6,Critical,,Housing Instability,Flood Risk,93,33,96,77,96,13.6,84.1,38.7004,10
+42101005500,Census Tract 55,Clearview,5897,93.8,Critical,,Flood Risk,Flood Risk,72,53,96,76,84,10.7,91,44.452,10
+42101005600,Census Tract 56,Eastwick,1138,90.2,Critical,,Flood Risk,Flood Risk,59,54,96,79,75,9.7,95.6,49.5606,10
+42101006000,Census Tract 60,Penrose,6440,97.8,Critical,,Flood Risk,Flood Risk,90,71,96,80,78,14.1,91,49.173,10
+42101006100,Census Tract 61,Elmwood,2919,73.5,High,,Social Vulnerability,Social Vulnerability,82,69,0,81,64,18.1,93.7,51.2161,10
+42101006200,Census Tract 62,Elmwood,4394,84.5,Critical,,Housing Instability,Housing Instability,90,69,0,80,97,16.1,96.1,43.5593,10
+42101006300,Census Tract 63,Paschall,4415,97.1,Critical,,Social Vulnerability,Flood Risk,98,52,96,78,80,13.9,95.9,64.2857,10
+42101006400,Census Tract 64,Paschall,4717,98.5,Critical,,Flood Risk,Flood Risk,92,72,96,78,92,17,94.7,66.5306,10
+42101006500,Census Tract 65,,4672,96.5,Critical,,Flood Risk,Flood Risk,75,71,96,78,80,16.2,98.7,56.0077,10
+42101006600,Census Tract 66,Paschall,3396,85.6,Critical,,Social Vulnerability,Housing Instability,98,63,0,83,94,13.1,95.6,66.9433,10
+42101006700,Census Tract 67,Elmwood,7868,72.3,High,,Social Vulnerability,Social Vulnerability,94,60,0,84,49,18.8,98.8,61.2858,10
+42101007000,Census Tract 70,Southwest Schuylkill,3521,64.6,High,,Air Quality,Heat Exposure,66,71,0,84,52,22.6,98.9,60.7781,10
+42101007101,Census Tract 71.01,Kingsessing,2317,71.2,High,,Social Vulnerability,Social Vulnerability,84,72,0,81,48,18.9,93.4,64.8181,10
+42101007102,Census Tract 71.02,Kingsessing,4584,83,Critical,,Housing Instability,Housing Instability,85,72,0,84,90,17.8,97,57.4575,10
+42101007200,Census Tract 72,Kingsessing,4525,84.2,Critical,,Housing Instability,Housing Instability,88,72,0,84,90,13.4,98.3,59.4096,10
+42101007300,Census Tract 73,Kingsessing,3295,55.9,Elevated,,Air Quality,Heat Exposure,51,70,0,85,50,26.7,82.1,39.3019,10
+42101007400,Census Tract 74,Southwest Schuylkill,3955,74.8,High,,Air Quality,Social Vulnerability,85,63,0,86,67,20.1,91.2,53.8067,10
+42101007700,Census Tract 77,Woodland Terrace,1815,63.2,High,,Air Quality,Housing Instability,61,60,0,86,71,8.1,46.3,39.0532,10.4
+42101007800,Census Tract 78,Cedar Park,4191,72.9,High,,Air Quality,Housing Instability,66,68,0,85,85,9.6,37.6,37.8559,10.4
+42101007900,Census Tract 79,Cedar Park,3952,24.1,Moderate,,Air Quality,Heat Exposure,9,68,0,85,28,7.5,42,26.0121,10.4
+42101008000,Census Tract 80,Cobbs Creek,3867,65.8,High,,Air Quality,Housing Instability,54,71,0,84,75,10.3,80.2,32.18,10.4
+42101008101,Census Tract 81.01,Cobbs Creek,3119,80.2,Critical,,Housing Instability,Housing Instability,82,66,0,82,95,10.2,90.8,61.2375,10.4
+42101008102,Census Tract 81.02,Cobbs Creek,4902,87.3,Critical,,Social Vulnerability,Housing Instability,94,75,0,82,93,23.5,83.2,50.5585,10.4
+42101008200,Census Tract 82,Cobbs Creek,7503,98,Critical,,Housing Instability,Flood Risk,83,72,96,76,96,18.4,98.5,58.4822,10.2
+42101008301,Census Tract 83.01,Cobbs Creek,4111,95.9,Critical,,Flood Risk,Flood Risk,91,72,96,77,45,19.5,96.6,50.9899,10.4
+42101008302,Census Tract 83.02,Cobbs Creek,4844,78.9,High,,Social Vulnerability,Social Vulnerability,92,63,0,81,78,22.2,97.7,59.7233,10.4
+42101008400,Census Tract 84,Cobbs Creek,5403,82.1,Critical,,Social Vulnerability,Housing Instability,88,75,0,78,83,14.5,98.3,44.9055,10.4
+42101008500,Census Tract 85,Cobbs Creek,6515,71.3,High,,Air Quality,Heat Exposure,74,70,0,84,65,19,89.9,49.8848,10.4
+42101008601,Census Tract 86.01,Walnut Hill,3376,71.1,High,,Air Quality,Housing Instability,65,68,0,86,79,14.2,44.6,31.0492,10.4
+42101008602,Census Tract 86.02,Walnut Hill,3168,69.4,High,,Air Quality,Social Vulnerability,84,49,0,86,70,15.4,73.1,66.7929,10.4
+42101008701,Census Tract 87.01,Spruce Hill,3374,53.1,Elevated,,Air Quality,Heat Exposure,31,73,0,86,68,4.6,39.5,27.534,10.4
+42101008702,Census Tract 87.02,Spruce Hill,2836,59.9,Elevated,,Housing Instability,Housing Instability,60,43,0,86,87,12.2,46,46.2991,10.4
+42101008801,Census Tract 88.01,University City,2231,47.3,Elevated,,Housing Instability,Housing Instability,59,12,0,87,95,5.5,66.9,51.6417,10.4
+42101008802,Census Tract 88.02,University City,6156,68.1,High,,Housing Instability,Housing Instability,63,56,0,87,89,5.8,59.6,74.2405,10.4
+42101009000,Census Tract 90,Powelton,7375,64.1,High,,Housing Instability,Housing Instability,69,36,0,89,93,12.6,43,68.6151,10.4
+42101009100,Census Tract 91,University City,2962,74.2,High,,Air Quality,Housing Instability,86,43,0,88,88,25.8,70.5,63.4823,10.4
+42101009200,Census Tract 92,West Powelton,3444,71.7,High,,Air Quality,Social Vulnerability,83,51,0,87,75,16.2,80.2,48.6353,10.4
+42101009300,Census Tract 93,Dunlap,5200,83.3,Critical,,Social Vulnerability,Social Vulnerability,93,69,0,85,80,18.8,95.5,63.0192,10.4
+42101009400,Census Tract 94,Haddington,3864,83.6,Critical,,Social Vulnerability,Housing Instability,93,64,0,82,91,23.2,98.9,68.4183,10.4
+42101009500,Census Tract 95,Haddington,3755,76.8,High,,Housing Instability,Housing Instability,73,74,0,81,86,20,99.1,61.9973,10.4
+42101009600,Census Tract 96,Haddington,3528,47.1,Elevated,,Air Quality,,65,58,0,76,30,17.8,100,62.2732,10.4
+42101009801,Census Tract 98.01,Overbrook,2563,65.2,High,,Air Quality,Housing Instability,67,64,0,75,74,15.6,93.4,23.332,10.4
+42101009802,Census Tract 98.02,Overbrook,5787,47.5,Elevated,,Air Quality,Heat Exposure,48,74,0,76,34,12.4,96.3,29.8081,10.4
+42101010000,Census Tract 100,Overbrook,5306,74.8,High,,Social Vulnerability,Social Vulnerability,86,69,0,77,68,12.3,95.1,43.4558,10.4
+42101010100,Census Tract 101,Carroll Park,6303,76.6,High,,Housing Instability,Housing Instability,79,72,0,77,82,14.5,98.4,47.8081,10.4
+42101010200,Census Tract 102,Haddington,3427,74,High,,Social Vulnerability,Social Vulnerability,89,66,0,79,62,19.6,99.5,51.6593,10.4
+42101010300,Census Tract 103,Haddington,2632,81.4,Critical,,Housing Instability,Housing Instability,79,73,0,83,92,16.2,98.6,57.7127,10.4
+42101010400,Census Tract 104,Mill Creek,3551,73.9,High,,Social Vulnerability,Social Vulnerability,89,65,0,86,55,21.7,97,62.9216,10.4
+42101010500,Census Tract 105,Mill Creek,4251,76.5,High,,Social Vulnerability,Social Vulnerability,96,45,0,88,79,30.1,95,51.3572,10.4
+42101010600,Census Tract 106,Haverford North,1799,80.6,Critical,,Housing Instability,Housing Instability,91,49,0,89,98,23.6,92.3,67.8429,10.4
+42101010700,Census Tract 107,Belmont,3255,85.4,Critical,,Social Vulnerability,Housing Instability,96,62,0,89,92,17,93.7,72.2513,10.4
+42101010800,Census Tract 108,Mantua,4532,75.7,High,,Air Quality,Housing Instability,88,49,0,89,83,13.1,92.1,75.7013,10.4
+42101010900,Census Tract 109,Mantua,2717,74.3,High,,Housing Instability,Housing Instability,88,41,0,89,89,17.9,84.7,73.0217,10.4
+42101011000,Census Tract 110,East Parkside,2729,84.5,Critical,,Social Vulnerability,Housing Instability,97,58,0,89,92,22.8,91.8,73.8365,10.4
+42101011100,Census Tract 111,West Parkside,4049,74.1,High,,Air Quality,Housing Instability,82,57,0,84,81,25.1,98,57.2002,10.4
+42101011200,Census Tract 112,Carroll Park,5307,80.5,Critical,,Housing Instability,Housing Instability,77,73,0,78,96,16,99.6,57.9339,10.4
+42101011300,Census Tract 113,Overbrook,3822,77.1,High,,Housing Instability,Housing Instability,72,75,0,78,90,15.3,97.8,63.6316,10.4
+42101011400,Census Tract 114,Overbrook,6843,65.1,High,,Social Vulnerability,Social Vulnerability,84,66,0,77,40,18.1,95.7,47.1695,10.4
+42101011500,Census Tract 115,Overbrook,4881,40,Elevated,,Air Quality,Heat Exposure,30,75,0,77,42,9,93.1,22.6183,10.4
+42101011700,Census Tract 117,Overbrook,2009,35.1,Moderate,,Air Quality,Heat Exposure,44,69,0,77,11,15,55.4,34.1563,10.4
+42101011800,Census Tract 118,Wynnefield,5048,74.9,High,,Housing Instability,Housing Instability,73,71,0,77,86,16.7,99.5,48.0982,10.4
+42101011900,Census Tract 119,Wynnefield,5570,72.3,High,,Social Vulnerability,Social Vulnerability,82,60,0,78,76,19.2,94.4,33.2301,10.4
+42101012000,Census Tract 120,Overbrook,1917,75.5,High,,Housing Instability,Housing Instability,82,64,0,78,83,15.3,71,23.7857,10.4
+42101012100,Census Tract 121,Wynnefield,3052,68.2,High,,Air Quality,Housing Instability,70,67,0,80,71,25.2,80.2,26.6716,10.4
+42101012201,Census Tract 122.01,Wynnefield Heights,2954,66.6,High,,Air Quality,Housing Instability,80,34,0,88,87,21,78.4,42.7555,10.4
+42101012203,Census Tract 122.03,Wynnefield Heights,1074,54.5,Elevated,,Housing Instability,Housing Instability,52,37,0,85,93,8.2,78.6,31.7504,10.4
+42101012204,Census Tract 122.04,Wynnefield Heights,3915,77.4,High,,Air Quality,Social Vulnerability,83,69,0,88,70,21.7,86.4,30.1096,10.4
+42101012501,Census Tract 125.01,Logan Square,2235,48.9,Elevated,,Air Quality,Housing Instability,57,18,0,91,88,9.4,40.3,19.2917,10.4
+42101012502,Census Tract 125.02,Logan Square,3743,78.3,High,,Flood Risk,Flood Risk,36,38,96,91,64,9.3,40.8,19.9839,10.4
+42101013100,Census Tract 131,East Poplar,1871,84,Critical,,Air Quality,Housing Instability,93,57,0,95,91,16,69.2,58.6114,10.2
+42101013200,Census Tract 132,West Poplar,2957,73.1,High,,Social Vulnerability,Housing Instability,95,24,0,95,91,21.6,74.3,49.252,10.4
+42101013300,Census Tract 133,Spring Garden,3500,37.1,Moderate,,Air Quality,Air Quality,31,40,0,93,62,7.6,49.1,18.6857,10.4
+42101013401,Census Tract 134.01,Spring Garden,2974,46.3,Elevated,,Air Quality,Air Quality,33,57,0,92,62,17.6,13.9,11.9756,10.4
+42101013402,Census Tract 134.02,Spring Garden,2929,18.7,Lower,,Air Quality,Air Quality,15,50,0,93,18,6.9,27.9,20.8945,10.4
+42101013500,Census Tract 135,Francisville,4078,8.2,Lower,,Air Quality,Air Quality,2,46,0,93,5,4.4,23.1,7.4055,10.4
+42101013601,Census Tract 136.01,Fairmount,2882,29.1,Moderate,,Air Quality,Air Quality,13,66,0,91,35,6.1,22.6,11.8856,10.4
+42101013602,Census Tract 136.02,Fairmount,3975,27.7,Moderate,,Air Quality,Heat Exposure,7,68,0,90,37,5,26.8,14.5408,10.4
+42101013701,Census Tract 137.01,Brewerytown,1753,19.5,Lower,,Air Quality,Air Quality,13,30,0,90,57,8.8,54.1,17.2846,10.4
+42101013702,Census Tract 137.02,Brewerytown,4189,41.4,Elevated,,Air Quality,Air Quality,52,57,0,90,18,12.2,63.3,42.7548,10.4
+42101013800,Census Tract 138,Brewerytown,2077,42.7,Elevated,,Air Quality,Air Quality,52,51,0,93,27,16,74.7,41.3577,10.4
+42101013900,Census Tract 139,Sharswood,2585,50.2,Elevated,,Air Quality,Social Vulnerability,83,20,0,92,44,17.1,74,53.3151,10.4
+42101014000,Census Tract 140,North Central,5753,63.1,High,,Air Quality,Housing Instability,72,26,0,95,91,7,61.5,52.5095,10.4
+42101014100,Census Tract 141,Yorktown,2982,76,High,,Social Vulnerability,Housing Instability,98,24,0,95,98,24.4,74.4,66.566,10.4
+42101014201,Census Tract 142.01,Northern Liberties,3295,6.6,Lower,,Air Quality,Air Quality,2,32,0,95,12,5.9,21.8,4.6751,10
+42101014202,Census Tract 142.02,Northern Liberties,2273,57.6,Elevated,,Flood Risk,Flood Risk,9,20,96,93,62,4.6,21.9,4.3554,10
+42101014300,Census Tract 143,Fishtown - Lower Kensington,1979,49.4,Elevated,,Flood Risk,Flood Risk,7,36,96,95,15,15.7,17.9,12.6831,10
+42101014400,Census Tract 144,Old Kensington,5346,30.2,Moderate,,Air Quality,Air Quality,43,27,0,95,40,6.1,44.1,19.4537,10
+42101014500,Census Tract 145,Ludlow,2218,70.1,High,,Social Vulnerability,Social Vulnerability,95,28,0,95,73,24.4,91.2,50.2406,10.4
+42101014600,Census Tract 146,Yorktown,4745,78.2,High,,Air Quality,Housing Instability,90,44,0,95,90,13.8,63.9,50.875,10.4
+42101014700,Census Tract 147,North Central,3311,56.5,Elevated,,Air Quality,Air Quality,75,34,0,94,54,13.1,62.9,88.6658,10.4
+42101014800,Census Tract 148,North Central,898,69.5,High,,Air Quality,Housing Instability,84,33,0,94,82,17.7,95.3,72.9398,10.4
+42101014900,Census Tract 149,Brewerytown,4318,80.2,Critical,,Social Vulnerability,Social Vulnerability,97,51,0,92,79,22.8,96,57.2718,10.4
+42101015101,Census Tract 151.01,Strawberry Mansion,2161,63.8,High,,Air Quality,Social Vulnerability,79,55,0,90,44,8.2,94.1,64.4083,10.4
+42101015102,Census Tract 151.02,Strawberry Mansion,4930,82.9,Critical,,Air Quality,Social Vulnerability,92,63,0,92,80,21,98.9,49.8774,10.4
+42101015200,Census Tract 152,North Central,5975,83.8,Critical,,Social Vulnerability,Housing Instability,95,56,0,91,90,20.9,94.9,56.1338,10.4
+42101015300,Census Tract 153,North Central,5051,77.2,High,,Housing Instability,Housing Instability,94,33,0,94,96,14.8,59.6,79.0216,10.4
+42101015600,Census Tract 156,West Kensington,1664,75.9,High,,Air Quality,Social Vulnerability,84,58,0,95,68,21.9,76.8,58.5042,10
+42101015700,Census Tract 157,West Kensington,2493,61.6,High,,Air Quality,Housing Instability,60,39,0,95,86,12.3,42.4,33.1308,10
+42101015800,Census Tract 158,Fishtown - Lower Kensington,6849,41.9,Elevated,,Air Quality,Air Quality,26,52,0,95,64,7.8,23,27.712,10
+42101016001,Census Tract 160.01,Fishtown - Lower Kensington,2585,19.1,Lower,,Air Quality,Air Quality,6,66,0,94,12,17.2,12,20.2707,10
+42101016002,Census Tract 160.02,Fishtown - Lower Kensington,4404,52.5,Elevated,,Air Quality,Air Quality,37,60,0,94,67,6.3,17.9,25.7175,10
+42101016100,Census Tract 161,East Kensington,6125,54.1,Elevated,,Air Quality,Air Quality,64,34,0,94,66,15.2,42,27.804,10
+42101016200,Census Tract 162,West Kensington,2324,82.2,Critical,,Social Vulnerability,Social Vulnerability,95,54,0,94,83,25.8,92.1,59.6385,10
+42101016300,Census Tract 163,West Kensington,2615,81.4,Critical,,Social Vulnerability,Social Vulnerability,97,59,0,93,71,26.3,93,63.2215,10
+42101016400,Census Tract 164,Hartranft,4019,83.8,Critical,,Social Vulnerability,Housing Instability,99,49,0,92,94,30.6,99.1,70.3657,10.2
+42101016500,Census Tract 165,Hartranft,2850,78.9,High,,Air Quality,Social Vulnerability,85,66,0,93,71,43.6,98.4,68.1754,10.4
+42101016600,Census Tract 166,Hartranft,2244,75.5,High,,Air Quality,Social Vulnerability,89,49,0,93,75,23.9,89.9,42.4405,10.4
+42101016701,Census Tract 167.01,Stanton,3501,61.2,High,,Air Quality,Air Quality,70,68,0,92,28,27.2,96,46.0154,10.4
+42101016702,Census Tract 167.02,Stanton,2575,69.7,High,,Air Quality,Social Vulnerability,79,65,0,93,47,39.7,93,64.7904,10.4
+42101016800,Census Tract 168,Strawberry Mansion,3963,85.3,Critical,,Air Quality,Housing Instability,89,70,0,92,86,28.5,86,67.5094,10.4
+42101016901,Census Tract 169.01,Strawberry Mansion,3356,66,High,,Air Quality,Heat Exposure,73,69,0,90,42,25.8,99.3,51.6984,10.4
+42101016902,Census Tract 169.02,Strawberry Mansion,3925,64.4,High,,Air Quality,Air Quality,72,62,0,90,48,25.3,100,63.414,10.4
+42101017000,Census Tract 170,Allegheny West,3008,74.3,High,,Flood Risk,Flood Risk,58,32,96,89,23,26.7,80.8,43.6224,10.4
+42101017100,Census Tract 171,Allegheny West,3234,61,High,,Air Quality,Heat Exposure,62,72,0,91,37,16.2,98,61.8429,10.4
+42101017201,Census Tract 172.01,Allegheny West,2863,78.3,High,,Air Quality,Social Vulnerability,85,66,0,92,70,35.9,99.5,50.2491,10.4
+42101017202,Census Tract 172.02,Allegheny West,4415,75.4,High,,Air Quality,Heat Exposure,70,74,0,90,73,17.4,99.7,56.24,10.4
+42101017300,Census Tract 173,Glenwood,2070,61.2,High,,Air Quality,Social Vulnerability,82,42,0,91,50,39.7,92.1,64.6479,10.4
+42101017400,Census Tract 174,Hartranft,2456,73.6,High,,Social Vulnerability,Social Vulnerability,93,63,0,91,42,39.8,99.7,65.6834,10.4
+42101017500,Census Tract 175,Hartranft,6716,89.7,Critical,,Social Vulnerability,Social Vulnerability,99,71,0,91,93,34,96.6,87.6044,10.2
+42101017601,Census Tract 176.01,McGuire,5031,87.6,Critical,,Social Vulnerability,Housing Instability,100,60,0,92,95,36.7,95,85.6508,10
+42101017602,Census Tract 176.02,Upper Kensington,4074,84.6,Critical,,Social Vulnerability,Housing Instability,98,52,0,92,95,38.8,95.6,79.6277,10
+42101017701,Census Tract 177.01,Upper Kensington,3175,83.5,Critical,,Air Quality,Social Vulnerability,90,68,0,92,79,48,90.7,67.1496,10
+42101017702,Census Tract 177.02,Upper Kensington,4726,87.7,Critical,,Social Vulnerability,Housing Instability,93,71,0,92,91,32.3,90.6,79.7024,10
+42101017800,Census Tract 178,Richmond,6592,88.3,Critical,,Social Vulnerability,Housing Instability,93,72,0,92,93,38.9,79.2,73.3313,10
+42101017900,Census Tract 179,Richmond,6675,81.2,Critical,,Air Quality,Housing Instability,82,69,0,92,82,18.6,69.9,60.9081,10
+42101018001,Census Tract 180.01,Richmond,2251,42.5,Elevated,,Air Quality,Air Quality,46,68,0,92,13,14.1,21.3,34.3036,10
+42101018002,Census Tract 180.02,Richmond,5381,54.9,Elevated,,Air Quality,Heat Exposure,41,70,0,92,56,17.5,27.4,32.2965,10
+42101018300,Census Tract 183,Bridesburg,3998,81.3,Critical,,Flood Risk,Flood Risk,26,66,96,91,53,21.8,4.6,20.4728,10
+42101018400,Census Tract 184,Bridesburg,2202,91.4,Critical,,Flood Risk,Flood Risk,57,69,96,90,50,16.4,9.4,31.4471,10
+42101018801,Census Tract 188.01,Harrowgate,3794,90.8,Critical,,Housing Instability,Housing Instability,99,71,0,92,100,32.9,80.5,94.387,10
+42101018802,Census Tract 188.02,Harrowgate,4262,87.1,Critical,,Housing Instability,Housing Instability,91,67,0,92,97,14.4,93.9,76.6102,10
+42101019000,Census Tract 190,Juniata Park,7729,97.3,Critical,,Flood Risk,Flood Risk,93,61,96,92,63,21.2,83.7,63.8763,10
+42101019100,Census Tract 191,Juniata Park,8628,97.9,Critical,,Flood Risk,Flood Risk,90,63,96,91,79,23.7,87.9,56.0732,10
+42101019200,Census Tract 192,Upper Kensington,8914,86,Critical,,Housing Instability,Housing Instability,91,64,0,91,97,22.2,93.9,79.703,10
+42101019501,Census Tract 195.01,Upper Kensington,4615,87.3,Critical,,Social Vulnerability,Social Vulnerability,98,67,0,92,86,32.8,94.8,74.0555,10
+42101019502,Census Tract 195.02,Upper Kensington,3901,84.1,Critical,,Air Quality,Social Vulnerability,89,70,0,92,81,32.9,97.4,77.4758,10
+42101019700,Census Tract 197,Hunting Park,6746,88.5,Critical,,Housing Instability,Housing Instability,94,72,0,90,95,36.5,98.2,80.2104,10.4
+42101019800,Census Tract 198,Hunting Park,6456,87.2,Critical,,Social Vulnerability,Social Vulnerability,95,74,0,90,82,31.8,97,62.7323,10.4
+42101019900,Census Tract 199,Franklinville,5166,89.9,Critical,,Social Vulnerability,Social Vulnerability,99,75,0,90,90,39.7,99.4,62.679,10.4
+42101020000,Census Tract 200,Franklinville,1146,79.5,High,,Social Vulnerability,Social Vulnerability,96,68,0,91,54,36.6,94.2,89.0355,10.4
+42101020101,Census Tract 201.01,Tioga,3196,85.6,Critical,,Social Vulnerability,Social Vulnerability,99,65,0,90,82,23.1,98.7,67.9798,10.4
+42101020102,Census Tract 201.02,Tioga,3543,82,Critical,,Air Quality,Housing Instability,81,72,0,90,84,28,99,55.9977,10.4
+42101020200,Census Tract 202,Tioga,4252,73.7,High,,Air Quality,Social Vulnerability,87,66,0,91,49,30.2,97.7,57.251,10.4
+42101020300,Census Tract 203,Hunting Park,2564,85.5,Critical,,Social Vulnerability,Social Vulnerability,97,74,0,90,72,27.2,96.7,48.4848,10.4
+42101020400,Census Tract 204,Nicetown,3981,80.9,Critical,,Air Quality,Housing Instability,79,72,0,90,83,28.3,98.8,66.8395,10.4
+42101020500,Census Tract 205,Tioga,3143,74.6,High,,Air Quality,Social Vulnerability,83,65,0,91,61,24.6,96.6,40.8221,10.4
+42101020600,Census Tract 206,East Falls,2009,69.3,High,,Air Quality,Housing Instability,58,61,0,91,88,11.8,48.7,24.1537,10.4
+42101020701,Census Tract 207.01,East Falls,4309,57.4,Elevated,,Flood Risk,Flood Risk,8,65,96,89,2,8.2,23.6,20.2652,10.4
+42101020702,Census Tract 207.02,East Falls,2095,58.4,Elevated,,Flood Risk,Flood Risk,26,38,96,89,14,10.8,30.3,14.076,10.4
+42101020800,Census Tract 208,East Falls,2528,94,Critical,,Flood Risk,Flood Risk,62,70,96,89,61,15.7,58.1,21.7452,10.4
+42101020900,Census Tract 209,Wissahickon,3366,61,High,,Flood Risk,Flood Risk,14,51,96,86,27,10.2,27.8,20.512,10.4
+42101021000,Census Tract 210,Roxborough,5214,63.1,High,,Flood Risk,Flood Risk,11,64,96,86,20,12.1,18.6,19.9379,10.4
+42101021100,Census Tract 211,Roxborough,2581,33.4,Moderate,,Air Quality,Heat Exposure,16,68,0,85,47,4.9,29.4,17.3286,10.4
+42101021200,Census Tract 212,Roxborough,2967,32.9,Moderate,,Air Quality,Heat Exposure,32,73,0,84,12,13.1,18.9,19.3185,10.4
+42101021300,Census Tract 213,Roxborough,3243,23.3,Moderate,,Air Quality,,16,66,0,85,18,14.6,18.9,21.5232,10.4
+42101021400,Census Tract 214,Manayunk,3520,75.8,High,,Flood Risk,Flood Risk,15,62,96,85,63,13.8,15.2,16.4148,10.4
+42101021500,Census Tract 215,Germany Hill,3995,59.5,Elevated,,Flood Risk,Flood Risk,22,40,96,83,29,5.9,29.8,18.8235,10.4
+42101021600,Census Tract 216,Dearnley Park,2256,65.9,High,,Flood Risk,Flood Risk,34,22,96,82,57,17.9,32.9,16.6295,10.4
+42101021700,Census Tract 217,Upper Roxborough,5781,21.2,Moderate,,Air Quality,,26,62,0,80,7,15.9,19.7,18.5885,10.6
+42101021800,Census Tract 218,Upper Roxborough,4997,63.9,High,,Air Quality,Housing Instability,59,62,0,81,80,16.7,41,25.2551,10.8
+42101021900,Census Tract 219,Upper Roxborough,1480,72.5,High,,Flood Risk,Flood Risk,32,50,96,79,47,9.8,15.1,26.7567,10.8
+42101022000,Census Tract 220,Upper Roxborough,1477,60.4,High,,Flood Risk,Flood Risk,40,31,96,81,17,24.7,25.2,9.0175,10.8
+42101023100,Census Tract 231,Chestnut Hill,1573,18.1,Lower,,Air Quality,Heat Exposure,2,75,0,78,18,8.1,11.8,6.3572,10.8
+42101023500,Census Tract 235,West Mount Airy,1288,20.1,Moderate,,Air Quality,Heat Exposure,14,72,0,82,7,8.1,39.4,6.677,10.4
+42101023600,Census Tract 236,West Mount Airy,2513,27.4,Moderate,,Air Quality,,27,55,0,84,30,6.5,49.6,13.9965,10.8
+42101023700,Census Tract 237,West Mount Airy,4874,57.6,Elevated,,Air Quality,Heat Exposure,62,71,0,84,37,9.8,68.9,26.3808,10.8
+42101023800,Census Tract 238,West Central Germantown,5396,80.7,Critical,,Housing Instability,Housing Instability,87,64,0,83,90,17.1,76.9,41.0721,10.6
+42101023900,Census Tract 239,West Central Germantown,1988,71.7,High,,Housing Instability,Housing Instability,76,51,0,84,90,25.9,71.8,47.7364,10.4
+42101024000,Census Tract 240,Germantown - Westside,4009,72.5,High,,Air Quality,Social Vulnerability,81,66,0,87,59,13.4,69.3,34.5768,10.4
+42101024100,Census Tract 241,Germantown - Penn Knox,1401,65.6,High,,Social Vulnerability,Social Vulnerability,87,50,0,84,52,42.8,83.7,55.5555,10.4
+42101024200,Census Tract 242,Southwest Germantown,4595,85.5,Critical,,Social Vulnerability,Social Vulnerability,93,71,0,88,84,21.9,83,52.2742,10.4
+42101024300,Census Tract 243,Southwest Germantown,4204,61.5,High,,Air Quality,Air Quality,62,68,0,91,45,21.5,89.4,36.6555,10.4
+42101024400,Census Tract 244,Southwest Germantown,3210,65.2,High,,Air Quality,Housing Instability,56,64,0,90,74,14.6,91.1,48.6435,10.4
+42101024500,Census Tract 245,Wister,4904,79.8,High,,Social Vulnerability,Social Vulnerability,95,52,0,86,86,28.5,95.6,75.139,10.6
+42101024600,Census Tract 246,East Germantown,2552,76.9,High,,Social Vulnerability,Social Vulnerability,88,67,0,83,68,20.7,87.6,67.812,10.6
+42101024700,Census Tract 247,East Germantown,4291,82.2,Critical,,Social Vulnerability,Social Vulnerability,89,75,0,82,77,22,95.8,57.3317,10.8
+42101024800,Census Tract 248,East Germantown,2250,57.8,Elevated,,Air Quality,Heat Exposure,51,77,0,82,49,13.1,98.1,48.7191,10.8
+42101024900,Census Tract 249,East Germantown,2614,84.6,Critical,,Social Vulnerability,Social Vulnerability,96,75,0,82,76,29.5,97.7,62.2417,10.8
+42101025200,Census Tract 252,Germantown - Morton,8034,76.8,High,,Social Vulnerability,Social Vulnerability,91,76,0,82,51,23.7,92,65.7438,10.8
+42101025300,Census Tract 253,East Mount Airy,4771,74.1,High,,Air Quality,Housing Instability,69,74,0,84,77,11.4,88.4,44.853,10.8
+42101025400,Census Tract 254,East Mount Airy,3784,68.4,High,,Air Quality,Heat Exposure,72,75,0,84,50,17.2,88.4,24.4843,10.8
+42101025500,Census Tract 255,East Mount Airy,2808,63.3,High,,Air Quality,Heat Exposure,61,74,0,84,53,24.3,60.6,20.2991,10.8
+42101025600,Census Tract 256,East Mount Airy,2814,31.9,Moderate,,Air Quality,Heat Exposure,25,76,0,84,16,8.7,49.5,17.6003,10.8
+42101025700,Census Tract 257,Chestnut Hill,3737,62.1,High,,Air Quality,Housing Instability,60,54,0,85,79,12.8,48.6,20.6315,10.8
+42101025800,Census Tract 258,Cedarbrook,1845,62.5,High,,Air Quality,Heat Exposure,63,77,0,86,40,25.7,95.6,28.4552,10.8
+42101025900,Census Tract 259,Cedarbrook,4311,70.6,High,,Air Quality,Heat Exposure,70,69,0,85,69,19.9,97.6,29.6752,10.8
+42101026000,Census Tract 260,Cedarbrook,3058,68.4,High,,Air Quality,Housing Instability,57,71,0,85,79,9,98.5,18.6069,10.8
+42101026100,Census Tract 261,Cedarbrook,2886,55.3,Elevated,,Air Quality,Heat Exposure,51,68,0,86,50,10.8,95.5,34.5179,10.8
+42101026200,Census Tract 262,West Oak Lane,4013,69,High,,Air Quality,Heat Exposure,68,73,0,85,60,10.5,98.1,29.3296,10.8
+42101026301,Census Tract 263.01,West Oak Lane,4007,55.4,Elevated,,Air Quality,Heat Exposure,52,77,0,86,36,16.6,97.8,33.691,10.8
+42101026302,Census Tract 263.02,West Oak Lane,4550,42.8,Elevated,,Air Quality,Heat Exposure,42,75,0,86,18,21.1,98.1,19.8901,10.8
+42101026400,Census Tract 264,West Oak Lane,5674,73.4,High,,Air Quality,Heat Exposure,73,77,0,85,62,19.3,98.8,34.3811,10.8
+42101026500,Census Tract 265,West Oak Lane,5370,81,Critical,,Social Vulnerability,Social Vulnerability,86,75,0,82,78,8.3,97.5,38.9899,10.8
+42101026600,Census Tract 266,West Oak Lane,7060,66.8,High,,Air Quality,Heat Exposure,67,77,0,85,49,11.1,99.2,55.2187,10.8
+42101026700,Census Tract 267,West Oak Lane,7518,78.9,High,,Social Vulnerability,Social Vulnerability,85,75,0,84,68,20.6,100,44.6661,10.8
+42101026800,Census Tract 268,East Oak Lane,4308,73.4,High,,Social Vulnerability,Social Vulnerability,87,57,0,85,68,24.1,90.6,45.9452,10.8
+42101026900,Census Tract 269,East Oak Lane,2431,74.3,High,,Air Quality,Housing Instability,66,73,0,87,81,11.4,79.6,21.7495,10.8
+42101027000,Census Tract 270,East Oak Lane,2688,60.5,High,,Air Quality,Heat Exposure,72,69,0,89,26,14.3,86.9,15.282,10.8
+42101027100,Census Tract 271,East Oak Lane,2609,77.5,High,,Air Quality,Heat Exposure,82,77,0,89,59,23.1,93.4,26.6297,10.8
+42101027200,Census Tract 272,Melrose Park Gardens,4782,96.9,Critical,,Flood Risk,Flood Risk,80,72,96,89,64,12.3,98.1,35.759,10.8
+42101027300,Census Tract 273,Olney,5601,86.8,Critical,,Housing Instability,Housing Instability,88,77,0,89,90,19,88.4,46.2238,10.8
+42101027401,Census Tract 274.01,Olney,3223,86.4,Critical,,Social Vulnerability,Social Vulnerability,95,71,0,89,83,23,98,52.1253,10.8
+42101027402,Census Tract 274.02,Olney,7055,81.7,Critical,,Air Quality,Social Vulnerability,88,76,0,89,67,17.7,92.2,50.007,10.8
+42101027500,Census Tract 275,Olney,4667,80.9,Critical,,Air Quality,Heat Exposure,81,76,0,89,75,21.7,96.6,43.6167,10.8
+42101027600,Census Tract 276,Fern Rock,4066,84.5,Critical,,Housing Instability,Housing Instability,81,76,0,89,91,11.5,98.4,37.3585,10.8
+42101027700,Census Tract 277,Ogontz,5197,79.5,High,,Social Vulnerability,Social Vulnerability,88,73,0,84,68,19.8,97.6,51.7413,10.8
+42101027800,Census Tract 278,Ogontz,5082,83.8,Critical,,Social Vulnerability,Social Vulnerability,91,72,0,88,78,16.7,98.3,49.6261,10.8
+42101027901,Census Tract 279.01,Ogontz,3256,73.2,High,,Air Quality,Heat Exposure,75,74,0,83,66,16.9,99.3,59.0909,10.8
+42101027902,Census Tract 279.02,Logan,4912,71.7,High,,Air Quality,Housing Instability,76,60,0,86,73,11,73.1,65.5815,10.8
+42101028000,Census Tract 280,Logan,4212,85.4,Critical,,Social Vulnerability,Social Vulnerability,94,68,0,88,86,21,98.9,45.5614,10.4
+42101028100,Census Tract 281,Logan,3976,76.6,High,,Air Quality,Housing Instability,75,71,0,89,76,16.3,92.6,52.515,10.6
+42101028200,Census Tract 282,Logan,4893,87,Critical,,Social Vulnerability,Social Vulnerability,96,75,0,89,80,32.9,96.8,64.4449,10.8
+42101028300,Census Tract 283,Logan,6545,86.3,Critical,,Social Vulnerability,Social Vulnerability,94,75,0,89,80,26.7,97.7,66.6249,10.4
+42101028400,Census Tract 284,Olney,3633,75.4,High,,Air Quality,Social Vulnerability,87,74,0,89,46,20.8,95.8,74.4509,10.4
+42101028500,Census Tract 285,Olney,2625,68.5,High,,Social Vulnerability,Social Vulnerability,92,68,0,89,22,36.9,99.2,73.5258,10.4
+42101028600,Census Tract 286,Olney,6980,82.6,Critical,,Social Vulnerability,Housing Instability,92,58,0,89,90,19.7,97.7,52.5214,10.4
+42101028700,Census Tract 287,Feltonville,2775,86.9,Critical,,Housing Instability,Housing Instability,93,66,0,89,97,19.9,98.7,83.285,10
+42101028800,Census Tract 288,Feltonville,4662,82.6,Critical,,Air Quality,Housing Instability,88,66,0,90,86,22.7,93.7,72.2007,10
+42101028901,Census Tract 289.01,Feltonville,4015,76.3,High,,Social Vulnerability,Social Vulnerability,91,69,0,91,48,23.7,95.6,57.7085,10
+42101028902,Census Tract 289.02,Juniata Park,6431,98.6,Critical,,Flood Risk,Flood Risk,92,62,96,90,91,17.4,92.9,60.4752,10
+42101029000,Census Tract 290,Olney,8182,88,Critical,,Social Vulnerability,Social Vulnerability,98,68,0,90,91,19.1,96.9,74.3803,10.8
+42101029100,Census Tract 291,Lawndale,4316,99.5,Critical,,Social Vulnerability,Flood Risk,98,77,96,90,91,25.2,96.9,54.0315,10.8
+42101029200,Census Tract 292,Northwood,4417,94.6,Critical,,Flood Risk,Flood Risk,69,76,96,90,46,20.2,82.2,27.1904,10.8
+42101029300,Census Tract 293,Frankford,3563,98.9,Critical,,Flood Risk,Flood Risk,91,72,96,92,88,28.5,75.4,48.4634,10
+42101029400,Census Tract 294,Frankford,3841,99.3,Critical,,Social Vulnerability,Flood Risk,99,72,96,92,88,25.5,88.3,84.9258,10
+42101029800,Census Tract 298,Wissinoming,5299,77.2,High,,Social Vulnerability,Social Vulnerability,93,68,0,92,48,22.2,87.3,63.692,10
+42101029900,Census Tract 299,Frankford,4475,88.9,Critical,,Housing Instability,Housing Instability,95,68,0,92,97,26.5,91.8,75.5759,10
+42101030000,Census Tract 300,Frankford,8294,82.4,Critical,,Air Quality,Social Vulnerability,90,70,0,92,71,24.3,85.9,54.5575,10.4
+42101030100,Census Tract 301,Northwood,6010,86.9,Critical,,Air Quality,Housing Instability,91,70,0,92,92,23.2,83.9,55.8236,10.2
+42101030200,Census Tract 302,Northwood,8013,85.4,Critical,,Social Vulnerability,Social Vulnerability,92,75,0,92,75,19.6,78.2,45.9842,10.8
+42101030501,Census Tract 305.01,Lawndale,4946,88.2,Critical,,Social Vulnerability,Housing Instability,92,76,0,90,90,18.6,92.8,56.2272,10.8
+42101030502,Census Tract 305.02,Lawndale,7267,86.4,Critical,,Social Vulnerability,Social Vulnerability,92,75,0,89,84,11.1,89.7,60.8641,10.8
+42101030600,Census Tract 306,Lawndale,7192,86.4,Critical,,Social Vulnerability,Housing Instability,95,66,0,88,94,21.1,65.5,35.552,10.8
+42101030700,Census Tract 307,Burholme,4387,78.4,High,,Social Vulnerability,Social Vulnerability,90,56,0,87,84,15.8,76.2,37.1552,10.8
+42101030800,Census Tract 308,Oxford Circle,5338,79.3,High,,Air Quality,Social Vulnerability,83,75,0,87,70,19.6,75.1,29.1823,10.8
+42101030900,Census Tract 309,Oxford Circle,4459,89.1,Critical,,Housing Instability,Housing Instability,92,74,0,89,98,13.6,82.8,46.1986,10.8
+42101031000,Census Tract 310,Oxford Circle,7860,84.4,Critical,,Housing Instability,Housing Instability,83,73,0,88,92,7.8,71.1,45.4108,10.8
+42101031101,Census Tract 311.01,Oxford Circle,4551,82.2,Critical,,Air Quality,Social Vulnerability,89,76,0,90,66,15.4,74.7,41.1777,10.8
+42101031102,Census Tract 311.02,Oxford Circle,4748,87.3,Critical,,Air Quality,Housing Instability,91,74,0,91,89,16.2,95.1,48.4867,10.8
+42101031200,Census Tract 312,Oxford Circle,5125,83.7,Critical,,Air Quality,Housing Instability,78,75,0,92,91,12.6,95,41.0731,10.8
+42101031300,Census Tract 313,Oxford Circle,7227,86.5,Critical,,Social Vulnerability,Social Vulnerability,96,72,0,91,81,12.6,77,44.3614,10.8
+42101031401,Census Tract 314.01,Oxford Circle,7461,88.3,Critical,,Housing Instability,Housing Instability,90,77,0,90,93,16.2,64.7,60.8003,10.8
+42101031402,Census Tract 314.02,Oxford Circle,6039,86.4,Critical,,Housing Instability,Housing Instability,89,72,0,90,92,6.9,85.2,57.4896,10.8
+42101031501,Census Tract 315.01,Mayfair,7479,79.7,High,,Air Quality,Housing Instability,78,71,0,90,82,12.5,58,47.1416,10.8
+42101031502,Census Tract 315.02,Mayfair,3700,86.2,Critical,,Social Vulnerability,Social Vulnerability,93,73,0,90,83,11.3,60.8,60,10.8
+42101031600,Census Tract 316,Mayfair,6236,65,High,,Air Quality,Heat Exposure,66,75,0,91,40,9.4,66.2,40.3491,10.8
+42101031700,Census Tract 317,Mayfair,6109,87.5,Critical,,Social Vulnerability,Housing Instability,93,73,0,91,88,17.5,72.3,57.0116,10.8
+42101031800,Census Tract 318,Mayfair,4086,75.1,High,,Air Quality,Heat Exposure,71,76,0,92,65,15.2,78.6,35.0709,10.8
+42101031900,Census Tract 319,Wissinoming,5354,89.3,Critical,,Social Vulnerability,Housing Instability,93,77,0,92,90,20.7,68.4,56.9636,10.8
+42101032000,Census Tract 320,Tacony,7873,74.8,High,,Air Quality,Heat Exposure,74,73,0,91,64,12.5,46.5,48.9775,10.8
+42101032100,Census Tract 321,Wissinoming,3801,78.2,High,,Air Quality,Heat Exposure,77,72,0,92,74,14.1,62.6,47.277,10.8
+42101032300,Census Tract 323,Wissinoming,3302,88.3,Critical,,Social Vulnerability,Social Vulnerability,97,76,0,91,81,26.7,74.7,60.6904,10.8
+42101032500,Census Tract 325,Tacony,6195,80.2,Critical,,Air Quality,Social Vulnerability,88,72,0,91,65,25.7,58.5,46.8668,10.8
+42101032600,Census Tract 326,Tacony,7012,63,High,,Air Quality,Heat Exposure,64,71,0,91,42,10.7,40.9,29.8203,10.8
+42101032900,Census Tract 329,Holmesburg,3656,96.2,Critical,,Flood Risk,Flood Risk,80,58,96,90,72,16.1,57.7,47.4015,10.8
+42101033000,Census Tract 330,Holmesburg,10323,87.4,Critical,,Air Quality,Housing Instability,89,77,0,90,89,17.7,68.4,47.8036,10.8
+42101033101,Census Tract 331.01,Mayfair,5402,80.2,Critical,,Air Quality,Housing Instability,80,70,0,90,82,14.3,54.8,37.9674,10.8
+42101033102,Census Tract 331.02,Holmesburg,3891,72.4,High,,Air Quality,Heat Exposure,72,75,0,90,57,9.9,37.4,30.2991,10.8
+42101033200,Census Tract 332,Mayfair,3077,96.4,Critical,,Flood Risk,Flood Risk,69,73,96,88,74,9.3,57.4,35.8613,10.8
+42101033300,Census Tract 333,Lexington Park,3730,65.4,High,,Air Quality,,73,57,0,88,58,18.9,39.6,34.8851,10.8
+42101033400,Census Tract 334,Rhawnhurst,5457,88,Critical,,Social Vulnerability,Social Vulnerability,96,77,0,89,84,14,55.4,39.2099,10.8
+42101033500,Census Tract 335,Rhawnhurst,4077,89.1,Critical,,Housing Instability,Housing Instability,96,72,0,88,96,9,65.2,43.391,10.8
+42101033600,Census Tract 336,Rhawnhurst,6285,82.8,Critical,,Air Quality,Housing Instability,85,74,0,87,84,13.2,42.3,47.3667,10.8
+42101033701,Census Tract 337.01,Rhawnhurst,6779,85.9,Critical,,Social Vulnerability,Housing Instability,91,71,0,87,89,17.9,54.3,44.5102,10.8
+42101033702,Census Tract 337.02,Rhawnhurst,4489,36.4,Moderate,,Air Quality,,43,57,0,84,27,19.1,44.4,15.5396,10.8
+42101033800,Census Tract 338,Fox Chase,6526,70.3,High,,Air Quality,Social Vulnerability,74,63,0,86,67,17.7,39.2,21.8778,10.8
+42101033900,Census Tract 339,Fox Chase,3066,73.5,High,,Air Quality,Heat Exposure,74,74,0,86,65,27.4,52.1,24.6575,10.8
+42101034000,Census Tract 340,Fox Chase,3185,38.4,Moderate,,Air Quality,Heat Exposure,38,67,0,84,27,15,40.6,9.0966,10.8
+42101034100,Census Tract 341,Fox Chase,5828,67.5,High,,Air Quality,Housing Instability,67,66,0,83,69,18.3,32.7,25.9951,10.8
+42101034200,Census Tract 342,Fox Chase,3621,93.5,Critical,,Flood Risk,Flood Risk,77,54,96,82,64,19.3,35.3,28.8477,10.8
+42101034400,Census Tract 344,Bustleton,8014,48.1,Elevated,,Air Quality,Heat Exposure,46,75,0,81,32,13.4,29.4,15.2101,10.8
+42101034501,Census Tract 345.01,Bustleton,4955,72.5,High,,Housing Instability,Housing Instability,88,34,0,84,97,13.8,48.1,48.9202,10.8
+42101034502,Census Tract 345.02,Bustleton,5299,71.8,High,,Housing Instability,Housing Instability,87,36,0,84,94,17.5,53.9,35.1558,10.8
+42101034600,Census Tract 346,Pennypack,2679,64.2,High,,Housing Instability,Housing Instability,65,42,0,88,90,15.7,57,34.0052,10.8
+42101034701,Census Tract 347.01,Pennypack,7628,75.4,High,,Air Quality,Housing Instability,68,73,0,88,81,12.7,47.6,25.7341,10.8
+42101034702,Census Tract 347.02,Pennypack,3475,48.5,Elevated,,Air Quality,Heat Exposure,34,74,0,87,48,13.6,26.4,15.3577,10.8
+42101034801,Census Tract 348.01,Pennypack Woods,4719,82.8,Critical,,Flood Risk,Flood Risk,40,75,96,89,25,11.3,18.4,31.2539,10.8
+42101034802,Census Tract 348.02,Aston-Woodbridge,5716,86.6,Critical,,Flood Risk,Flood Risk,46,73,96,88,38,11.8,40.4,21.9209,10.8
+42101034803,Census Tract 348.03,Academy Gardens,3941,87.9,Critical,,Flood Risk,Flood Risk,52,70,96,88,39,14.2,16.7,21.7457,10.8
+42101034900,Census Tract 349,Torresdale,5398,73.3,High,,Air Quality,Heat Exposure,76,71,0,90,61,26.5,62.7,34.1422,10.8
+42101035100,Census Tract 351,Torresdale,3852,82.9,Critical,,Flood Risk,Flood Risk,60,45,96,87,40,21.7,27.4,26.7579,10.4
+42101035200,Census Tract 352,Torresdale,4578,71.2,High,,Flood Risk,Flood Risk,28,57,96,86,30,10.6,16.8,14.2074,10.8
+42101035301,Census Tract 353.01,Morrell Park,5111,76,High,,Flood Risk,Flood Risk,40,63,96,87,18,13.7,20.5,12.5865,10.8
+42101035302,Census Tract 353.02,Morrell Park,4691,92.6,Critical,,Flood Risk,Flood Risk,63,61,96,88,63,14.3,37.7,20.7205,10.8
+42101035500,Census Tract 355,Bustleton,7591,69.2,High,,Air Quality,Housing Instability,70,59,0,84,81,12.5,37,30.8411,10.8
+42101035601,Census Tract 356.01,Bustleton,5287,62.8,High,,Air Quality,Social Vulnerability,75,49,0,82,68,18.3,34.4,24.6192,10.8
+42101035602,Census Tract 356.02,Bustleton,3579,58.9,Elevated,,Air Quality,Heat Exposure,59,67,0,81,56,14.8,48,9.0726,10.8
+42101035701,Census Tract 357.01,Somerton,4771,79.7,High,,Housing Instability,Housing Instability,87,59,0,83,93,13.3,51.9,33.1377,10.8
+42101035702,Census Tract 357.02,Somerton,4781,67.4,High,,Housing Instability,Housing Instability,54,73,0,80,84,10,25.4,39.2804,10.8
+42101035800,Census Tract 358,Somerton,6152,96.5,Critical,,Flood Risk,Flood Risk,72,70,96,84,79,15.5,33.9,39.6167,11
+42101035900,Census Tract 359,Somerton,4952,70.2,High,,Air Quality,Housing Instability,68,68,0,85,72,18.1,36.5,30.5331,11
+42101036000,Census Tract 360,Somerton,3437,69.3,High,,Air Quality,Social Vulnerability,84,45,0,86,75,20.8,47.6,33.2566,10.8
+42101036100,Census Tract 361,Normandy Village,4160,86.3,Critical,,Flood Risk,Flood Risk,44,52,96,88,69,7.8,46.3,14.3509,10.8
+42101036201,Census Tract 362.01,Modena,5299,91.1,Critical,,Flood Risk,Flood Risk,58,69,96,88,48,16.7,17.2,18.5506,10.8
+42101036202,Census Tract 362.02,Modena,5856,77.8,High,,Flood Risk,Flood Risk,36,73,96,89,17,14.1,21.2,14.5004,10.8
+42101036203,Census Tract 362.03,Millbrook,4788,81.2,Critical,,Flood Risk,Flood Risk,35,65,96,88,44,16.3,14.5,15.8115,10.4
+42101036301,Census Tract 363.01,Franklin Mills,4073,88.4,Critical,,Flood Risk,Flood Risk,57,49,96,89,65,16.8,40.6,27.8325,10.4
+42101036302,Census Tract 363.02,Parkwood Manor,4111,96.3,Critical,,Flood Risk,Flood Risk,60,73,96,88,87,12.9,37.2,38.7629,10.8
+42101036303,Census Tract 363.03,Parkwood Manor,6840,65.7,High,,Flood Risk,Flood Risk,14,73,96,88,7,10.7,17.2,11.7066,10.6
+42101036400,Census Tract 364,Byberry,1004,48.3,Elevated,,Flood Risk,Flood Risk,32,10,96,88,15,27.6,23.2,32.4418,11
+42101036501,Census Tract 365.01,Somerton,4831,93.4,Critical,,Flood Risk,Flood Risk,72,46,96,86,79,20,37.3,25.9418,11
+42101036502,Census Tract 365.02,Somerton,4284,50.9,Elevated,,Flood Risk,Flood Risk,11,39,96,88,16,9.8,13.7,11.2278,11
+42101036600,Census Tract 366,Riverfront,2240,62.1,High,,Flood Risk,Flood Risk,27,17,96,90,53,8.7,32.9,6.6457,10
+42101036700,Census Tract 367,Northern Liberties,3611,36.3,Moderate,,Flood Risk,Flood Risk,5,22,96,93,2,5.7,23.7,11.908,10
+42101036901,Census Tract 369.01,University City,25,,,Not enough data,,,,,,,,,100,,10.4
+42101036902,Census Tract 369.02,University City,6267,82,Critical,,Flood Risk,Flood Risk,54,13,96,87,93,5.6,49.1,58.8718,10.4
+42101037200,Census Tract 372,Stadium District,3918,78.9,High,,Air Quality,Housing Instability,77,70,0,87,86,9.3,47.4,40.8116,9.6
+42101037300,Census Tract 373,Packer Park,6427,68.4,High,,Flood Risk,Flood Risk,44,34,96,86,27,12.3,25.3,12.8036,10
+42101037500,Census Tract 375,Overbrook,3700,86.9,Critical,,Flood Risk,Flood Risk,63,52,96,75,57,10.2,57.5,33.6511,10.4
+42101037600,Census Tract 376,Callowhill,3304,56.1,Elevated,,Air Quality,Air Quality,63,39,0,93,68,14.3,50.9,27.6813,10.2
+42101037700,Census Tract 377,Hartranft,5349,52.6,Elevated,,Air Quality,Social Vulnerability,81,21,0,94,51,18.3,65,72.0066,10.4
+42101037800,Census Tract 378,Richmond,2215,82.1,Critical,,Flood Risk,Flood Risk,36,64,96,92,40,18.6,13,33.1828,10
+42101037900,Census Tract 379,Richmond,5105,79.4,High,,Flood Risk,Flood Risk,44,63,96,92,18,15.3,9.2,26.1116,10
+42101038000,Census Tract 380,Frankford,2545,99.1,Critical,,Flood Risk,Flood Risk,93,69,96,92,93,19.6,48.9,60.1178,10
+42101038100,Census Tract 381,Tacony,780,98.9,Critical,,Flood Risk,Flood Risk,89,76,96,90,85,21.8,53.7,62.3076,10.8
+42101038200,Census Tract 382,Harrowgate,2819,98.4,Critical,,Flood Risk,Flood Risk,91,71,96,92,75,34.7,40.9,44.8031,10
+42101038301,Census Tract 383.01,Hunting Park,2356,88.7,Critical,,Social Vulnerability,Housing Instability,96,70,0,90,94,17.1,93.3,66.9135,10
+42101038400,Census Tract 384,Andorra,2529,13.5,Lower,,Air Quality,,17,54,0,78,9,13.9,24.8,5.9311,10.8
+42101038500,Census Tract 385,Chestnut Hill,1843,28,Moderate,,Air Quality,Heat Exposure,14,73,0,81,30,12.2,11.7,11.3292,10.8
+42101038600,Census Tract 386,Chestnut Hill,1395,64.5,High,,Flood Risk,Flood Risk,13,69,96,79,22,7.6,30.1,2.0129,10.8
+42101038700,Census Tract 387,Chestnut Hill,2559,68.3,High,,Flood Risk,Flood Risk,16,72,96,79,25,7.2,25.2,17.9914,10.8
+42101038800,Census Tract 388,West Mount Airy,3956,33.2,Moderate,,Air Quality,Heat Exposure,25,73,0,82,25,8.8,38.5,10.8371,10.8
+42101038900,Census Tract 389,East Germantown,3429,80.7,Critical,,Social Vulnerability,Social Vulnerability,91,71,0,82,73,22.8,92.9,30.1353,10.8
+42101039001,Census Tract 390.01,Crescentville,4047,84.4,Critical,,Air Quality,Housing Instability,87,68,0,90,89,15.5,92.4,51.9809,10.8
+42101039002,Census Tract 390.02,Crescentville,4685,80.7,Critical,,Air Quality,Social Vulnerability,88,73,0,90,66,22.5,91.8,48.4098,10.8
+42101039100,Census Tract 391,Bartram Village,3248,93.8,Critical,,Flood Risk,Flood Risk,75,70,96,84,45,28.5,100,84.1748,10
+42101980001,Census Tract 9800.01,East Park,0,,,No residents counted,,,,,,,,,,,10.4
+42101980002,Census Tract 9800.02,West Park,0,,,No residents counted,,,,,,,,,,,10.4
+42101980003,Census Tract 9800.03,University City,0,,,No residents counted,,,,,,,,,,,10.4
+42101980100,Census Tract 9801,Wissahickon Park,307,55.7,Elevated,,Flood Risk,Flood Risk,0,77,96,82,0,0,6.2,0,10.8
+42101980200,Census Tract 9802,Rhawnhurst,405,31.8,Moderate,,Flood Risk,Flood Risk,16,8,96,87,0,9.5,40.7,37.8787,10.8
+42101980300,Census Tract 9803,Northeast Phila Airport,0,,,No residents counted,,,,,,,,,,,10.8
+42101980400,Census Tract 9804,Airport,0,,,No residents counted,,,,,,,,,,,10
+42101980500,Census Tract 9805,Hunting Park,0,,,No residents counted,,,,,,,,,,,10.4
+42101980600,Census Tract 9806,Stadium District,0,,,No residents counted,,,,,,,,,,,10
+42101980701,Census Tract 9807.01,Riverfront,0,,,No residents counted,,,,,,,,,,,9.2
+42101980702,Census Tract 9807.02,Riverfront,0,,,No residents counted,,,,,,,,,,,9.2
+42101980800,Census Tract 9808,Overbrook,0,,,No residents counted,,,,,,,,,,,10.4
+42101980901,Census Tract 9809.01,Industrial,0,,,No residents counted,,,,,,,,,,,10
+42101980902,Census Tract 9809.02,Grays Ferry,0,,,No residents counted,,,,,,,,,,,10
+42101980903,Census Tract 9809.03,Grays Ferry,0,,,No residents counted,,,,,,,,,,,10
+42101980904,Census Tract 9809.04,Industrial,0,,,No residents counted,,,,,,,,,,,10
+42101980905,Census Tract 9809.05,Industrial,0,,,No residents counted,,,,,,,,,,,10
+42101980906,Census Tract 9809.06,Industrial,0,,,No residents counted,,,,,,,,,,,10
+42101989100,Census Tract 9891,Holmesburg,1265,,,Not enough data,,,,,,,,0,91.5,68.421,10.8
+42101989200,Census Tract 9892,Navy Yard,0,,,No residents counted,,,,,,,,,,,10
+42101989300,Census Tract 9893,Hunting Park,127,,,Not enough data,,,,,,,,,64.6,,10

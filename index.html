@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://meyeringn.goatcounter.com; connect-src 'self' https://meyeringn.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Philly Civic Data Commons</title>
+<meta name="description" content="Free, open civic datasets about Philadelphia: meeting access, SEPTA elevator outages, climate burden, disability climate vulnerability and City climate goals. CSV downloads with a data dictionary, checked automatically.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://meyeringn.github.io/philly-civic-data/">
+<meta property="og:title" content="Philly Civic Data Commons">
+<meta property="og:description" content="Free, open civic datasets about Philadelphia, with a data dictionary and automatic checks.">
+<meta property="og:image" content="https://meyeringn.github.io/philly-civic-data/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Share card reading Philly Civic Data Commons: open data about who gets left out, and where, checked before it is published. File labels list meeting access, SEPTA elevator outages, climate burden, disability climate vulnerability and city climate goals.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="site/styles.css">
+<script src="site/gc.js"></script>
+<script data-goatcounter="https://meyeringn.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <p class="eyebrow">Open data · Philadelphia</p>
+      <h1>Philly Civic Data Commons</h1>
+      <p class="lede">Free datasets about who gets left out in Philadelphia, and where. Each one comes from a public tool, is checked automatically before it's published, and keeps its full history.</p>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <section aria-labelledby="ds-h">
+        <h2 id="ds-h">Datasets</h2>
+      <!-- datasets:start -->
+      <ul class="datasets">
+        <li class="ds">
+          <h3><a href="data/open-door-index/findings.csv" download>Open Door Index: meeting-access findings</a></h3>
+          <p>Whether City Council and ten Philadelphia city boards document nine practices that let Disabled residents take part in public meetings. One row per public body per practice, each with the finding and the sources it rests on.</p>
+          <dl>
+            <div><dt>Download</dt><dd><a href="data/open-door-index/findings.csv" download>findings.csv<span class="sr">, Open Door Index: meeting-access findings</span></a> (CSV, 99 rows, 25 KB)</dd></div>
+            <div><dt>Last changed</dt><dd>December 11, 2026</dd></div>
+            <div><dt>From</dt><dd><a href="https://meyeringn.github.io/open-door-index/">Open Door Index</a> · <a href="https://github.com/meyeringn/open-door-index#readme">method<span class="sr"> for Open Door Index</span></a></dd></div>
+            <div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a></dd></div>
+            <div><dt>Columns</dt><dd><a href="https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md#open-door-index-meeting-access-findings">8 columns, described<span class="sr">, Open Door Index: meeting-access findings</span></a></dd></div>
+          </dl>
+        </li>
+        <li class="ds">
+          <h3><a href="data/septa-elevator/outages.csv" download>SEPTA elevator outages log</a></h3>
+          <p>Every elevator outage seen in SEPTA&#39;s public elevator outage feed since November 30, 2026, which keeps no history of its own. One row per outage. Times are UTC. Checks run hours apart, not continuously, so the true start and end of an outage fall between the times recorded.</p>
+          <dl>
+            <div><dt>Download</dt><dd><a href="data/septa-elevator/outages.csv" download>outages.csv<span class="sr">, SEPTA elevator outages log</span></a> (CSV, 33 rows, 10 KB)</dd></div>
+            <div><dt>Last changed</dt><dd>December 11, 2026</dd></div>
+            <div><dt>From</dt><dd><a href="https://meyeringn.github.io/uplift-transit/elevator-watch/">Elevator Watch (UpLift)</a> · <a href="https://github.com/meyeringn/uplift-transit#real-septa-outage-data-collecting-since-november-30-2026">method<span class="sr"> for Elevator Watch (UpLift)</span></a></dd></div>
+            <div><dt>License</dt><dd><a href="https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md">MIT License</a></dd></div>
+            <div><dt>Columns</dt><dd><a href="https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md#septa-elevator-outages-log">11 columns, described<span class="sr">, SEPTA elevator outages log</span></a></dd></div>
+          </dl>
+        </li>
+        <li class="ds">
+          <h3><a href="data/septa-elevator/coverage.csv" download>SEPTA elevator log: daily check-ins</a></h3>
+          <p>One row per daily check-in of the SEPTA elevator logger, so gaps in logging are visible. Read with the outages log.</p>
+          <dl>
+            <div><dt>Download</dt><dd><a href="data/septa-elevator/coverage.csv" download>coverage.csv<span class="sr">, SEPTA elevator log: daily check-ins</span></a> (CSV, 9 rows, 1 KB)</dd></div>
+            <div><dt>Last changed</dt><dd>December 11, 2026</dd></div>
+            <div><dt>From</dt><dd><a href="https://meyeringn.github.io/uplift-transit/elevator-watch/">Elevator Watch (UpLift)</a> · <a href="https://github.com/meyeringn/uplift-transit#real-septa-outage-data-collecting-since-november-30-2026">method<span class="sr"> for Elevator Watch (UpLift)</span></a></dd></div>
+            <div><dt>License</dt><dd><a href="https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md">MIT License</a></dd></div>
+            <div><dt>Columns</dt><dd><a href="https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md#septa-elevator-log-daily-check-ins">3 columns, described<span class="sr">, SEPTA elevator log: daily check-ins</span></a></dd></div>
+          </dl>
+        </li>
+        <li class="ds">
+          <h3><a href="data/climate-burden-index/tracts.csv" download>Climate Burden Index: Philadelphia census tracts</a></h3>
+          <p>A 0 to 100 climate-burden score for every Philadelphia census tract, built from CDC/ATSDR Environmental Justice Index 2024 and Social Vulnerability Index 2022, ranked against U.S. tracts with residents. Higher means more burden. Tracts with too few residents have no score and say why.</p>
+          <dl>
+            <div><dt>Download</dt><dd><a href="data/climate-burden-index/tracts.csv" download>tracts.csv<span class="sr">, Climate Burden Index: Philadelphia census tracts</span></a> (CSV, 408 rows, 51 KB)</dd></div>
+            <div><dt>Last changed</dt><dd>December 11, 2026</dd></div>
+            <div><dt>From</dt><dd><a href="https://meyeringn.github.io/climate-burden-index/">Climate Burden Index</a> · <a href="https://github.com/meyeringn/climate-burden-index#readme">method<span class="sr"> for Climate Burden Index</span></a></dd></div>
+            <div><dt>License</dt><dd><a href="https://github.com/meyeringn/climate-burden-index/blob/main/LICENSE">MIT License</a></dd></div>
+            <div><dt>Columns</dt><dd><a href="https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md#climate-burden-index-philadelphia-census-tracts">18 columns, described<span class="sr">, Climate Burden Index: Philadelphia census tracts</span></a></dd></div>
+          </dl>
+        </li>
+        <li class="ds">
+          <h3><a href="data/dcvi/tracts.csv" download>Disability Climate Vulnerability Index: Philadelphia census tracts</a></h3>
+          <p>A 0 to 100 score for every Philadelphia census tract that puts disability first: disability prevalence, climate hazard exposure and adaptive capacity, with the percentile behind each input. Higher means more vulnerable. Tracts with too few residents have no score and say why.</p>
+          <dl>
+            <div><dt>Download</dt><dd><a href="data/dcvi/tracts.csv" download>tracts.csv<span class="sr">, Disability Climate Vulnerability Index: Philadelphia census tracts</span></a> (CSV, 408 rows, 63 KB)</dd></div>
+            <div><dt>Last changed</dt><dd>December 11, 2026</dd></div>
+            <div><dt>From</dt><dd><a href="https://meyeringn.github.io/dcvi/">DCVI</a> · <a href="https://github.com/meyeringn/dcvi#readme">method<span class="sr"> for DCVI</span></a></dd></div>
+            <div><dt>License</dt><dd><a href="https://github.com/meyeringn/dcvi/blob/main/LICENSE">MIT License</a></dd></div>
+            <div><dt>Columns</dt><dd><a href="https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md#disability-climate-vulnerability-index-philadelphia-census-tracts">32 columns, described<span class="sr">, Disability Climate Vulnerability Index: Philadelphia census tracts</span></a></dd></div>
+          </dl>
+        </li>
+        <li class="ds">
+          <h3><a href="data/philly-2050-scoreboard/goals.csv" download>Philly 2050 Scoreboard: City climate goals</a></h3>
+          <p>Every climate goal in the City of Philadelphia&#39;s own plans, with its deadline, the latest published number, an independent check of progress, and the City&#39;s own rating where it gives one. One row per goal.</p>
+          <dl>
+            <div><dt>Download</dt><dd><a href="data/philly-2050-scoreboard/goals.csv" download>goals.csv<span class="sr">, Philly 2050 Scoreboard: City climate goals</span></a> (CSV, 14 rows, 8 KB)</dd></div>
+            <div><dt>Last changed</dt><dd>December 11, 2026</dd></div>
+            <div><dt>From</dt><dd><a href="https://meyeringn.github.io/philly-2050-scoreboard/">Philly 2050 Scoreboard</a> · <a href="https://github.com/meyeringn/philly-2050-scoreboard/blob/main/METHODOLOGY.md">method<span class="sr"> for Philly 2050 Scoreboard</span></a></dd></div>
+            <div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a></dd></div>
+            <div><dt>Columns</dt><dd><a href="https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md#philly-2050-scoreboard-city-climate-goals">12 columns, described<span class="sr">, Philly 2050 Scoreboard: City climate goals</span></a></dd></div>
+          </dl>
+        </li>
+      </ul>
+      <p class="meta">Sources last checked December 11, 2026. Every file's size and SHA-256 fingerprint are in <a href="data/manifest.json">manifest.json</a>.</p>
+      <!-- datasets:end -->
+      </section>
+
+      <section aria-labelledby="use-h">
+        <h2 id="use-h">How to use them</h2>
+        <ul class="plain">
+          <li><strong>In a spreadsheet:</strong> download a CSV and open it in Excel, Google Sheets or Numbers.</li>
+          <li><strong>In code:</strong> <a href="datapackage.json">datapackage.json</a> describes every file and column in the <a href="https://specs.frictionlessdata.io/data-package/">Frictionless Data Package</a> format, so tools that read it know the types and allowed values.</li>
+          <li><strong>To understand a column:</strong> the <a href="https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md">data dictionary</a> explains every one. Each source tool's method page has the full detail.</li>
+          <li><strong>To see what changed:</strong> every update is a commit, so <a href="https://github.com/meyeringn/philly-civic-data/commits/main/data">the history of the data folder</a> shows each change and when it happened.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="trust-h">
+        <h2 id="trust-h">How the data is kept honest</h2>
+        <ul class="plain">
+          <li>Every dataset comes straight from the published file of the tool that made it. Nothing is typed in by hand.</li>
+          <li>Before an update is kept, every row is checked: the right columns in the right order, the right types, values in range, and no duplicate rows.</li>
+          <li>If a source suddenly loses more than a quarter of its rows, the old copy stays and the update is flagged for a person to look at.</li>
+          <li>Each file's size and SHA-256 fingerprint are recorded, so a copy can be checked against the original.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="cite-h">
+        <h2 id="cite-h">Credit and licenses</h2>
+        <p>Each dataset keeps the license of the tool it comes from, listed with it above. Please credit the source tool as shown in the data dictionary, and say if you changed the data. Sources each tool cites belong to their publishers.</p>
+        <p>Found a problem in the data? <a href="https://github.com/meyeringn/philly-civic-data/issues">Open an issue</a> or email <a href="mailto:meyeringn@gmail.com">meyeringn@gmail.com</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Built by <a href="https://meyeringn.github.io/">Nico Meyering</a> in Philadelphia. Code: <a href="https://github.com/meyeringn/philly-civic-data">github.com/meyeringn/philly-civic-data</a> (MIT). <a href="https://meyeringn.github.io/accessibility/">Accessibility report card</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

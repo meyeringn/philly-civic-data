@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite the collection and credit each source tool as listed in DATA_DICTIONARY.md."
+title: "Philly Civic Data Commons"
+type: dataset
+authors:
+  - family-names: Meyering
+    given-names: Nico
+repository-code: "https://github.com/meyeringn/philly-civic-data"
+url: "https://meyeringn.github.io/philly-civic-data/"
+abstract: "Open, versioned civic datasets about Philadelphia from Nico Meyering's public tools: meeting access for Disabled residents (Open Door Index), SEPTA elevator outages, the Climate Burden Index, the Disability Climate Vulnerability Index and the Philly 2050 Scoreboard of City climate goals. CSV files with a Frictionless Data Package description, a data dictionary and automatic checks."
+keywords:
+  - Philadelphia
+  - open data
+  - disability
+  - accessibility
+  - climate
+  - civic tech
+license: MIT
