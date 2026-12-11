@@ -1,5 +1,7 @@
 # Philly Civic Data Commons
 
+[![Tests](https://github.com/meyeringn/philly-civic-data/actions/workflows/tests.yml/badge.svg)](https://github.com/meyeringn/philly-civic-data/actions/workflows/tests.yml) [![Accessibility check](https://github.com/meyeringn/philly-civic-data/actions/workflows/accessibility.yml/badge.svg)](https://github.com/meyeringn/philly-civic-data/actions/workflows/accessibility.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/meyeringn/philly-civic-data/badge)](https://scorecard.dev/viewer/?uri=github.com/meyeringn/philly-civic-data) [![License](https://img.shields.io/github/license/meyeringn/philly-civic-data)](LICENSE)
+
 **Free, open datasets about who gets left out in Philadelphia, and where.** Each one comes from a public tool I built, is checked automatically before it's published, and keeps its full history.
 
 **Browse and download:** https://meyeringn.github.io/philly-civic-data/
