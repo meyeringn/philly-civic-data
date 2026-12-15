@@ -14,8 +14,8 @@
 | Dataset | Rows | Last changed | From | License |
 |---|---:|---|---|---|
 | [Open Door Index: meeting-access findings](data/open-door-index/findings.csv) | 99 | December 11, 2026 | [Open Door Index](https://meyeringn.github.io/open-door-index/) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
-| [SEPTA elevator outages log](data/septa-elevator/outages.csv) | 43 | December 13, 2026 | [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) | [MIT](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) |
-| [SEPTA elevator log: daily check-ins](data/septa-elevator/coverage.csv) | 12 | December 13, 2026 | [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) | [MIT](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) |
+| [SEPTA elevator outages log](data/septa-elevator/outages.csv) | 43 | December 15, 2026 | [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) | [MIT](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) |
+| [SEPTA elevator log: daily check-ins](data/septa-elevator/coverage.csv) | 13 | December 15, 2026 | [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) | [MIT](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) |
 | [Climate Burden Index: Philadelphia census tracts](data/climate-burden-index/tracts.csv) | 408 | December 11, 2026 | [Climate Burden Index](https://meyeringn.github.io/climate-burden-index/) | [MIT](https://github.com/meyeringn/climate-burden-index/blob/main/LICENSE) |
 | [Disability Climate Vulnerability Index: Philadelphia census tracts](data/dcvi/tracts.csv) | 408 | December 11, 2026 | [DCVI](https://meyeringn.github.io/dcvi/) | [MIT](https://github.com/meyeringn/dcvi/blob/main/LICENSE) |
 | [Philly 2050 Scoreboard: City climate goals](data/philly-2050-scoreboard/goals.csv) | 14 | December 11, 2026 | [Philly 2050 Scoreboard](https://meyeringn.github.io/philly-2050-scoreboard/) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
