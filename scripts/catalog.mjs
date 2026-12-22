@@ -11,7 +11,9 @@ const pct = (name, description) => n(name, description, { min: 0, max: 100 });
 const URLS = { pattern: '^https://\\S+( https://\\S+)*$' };
 
 const CC_BY = { name: 'CC-BY-4.0', title: 'Creative Commons Attribution 4.0', path: 'https://creativecommons.org/licenses/by/4.0/' };
-const MIT = (repo) => ({ name: 'MIT', title: 'MIT License', path: `https://github.com/meyeringn/${repo}/blob/main/LICENSE${repo === 'uplift-transit' ? '.md' : ''}` });
+const MIT = (repo) => ({ name: 'MIT', title: 'MIT License', path: `https://github.com/meyeringn/${repo}/blob/main/LICENSE` });
+// SEPTA owns the feed behind the elevator data, so its terms apply. The four w's in the address are SEPTA's own.
+const SEPTA = { name: 'SEPTA-License', title: 'SEPTA License Agreement', path: 'https://wwww.septa.org/license-agreement/' };
 const NEIGHBORHOODS = 'Neighborhood names come from Philadelphia Neighborhoods by Abaca Labs (formerly Azavea), CC BY 4.0, via OpenDataPhilly.';
 
 const DCVI_PCTL = [
@@ -57,7 +59,7 @@ export const DATASETS = [
     tool: { name: 'Elevator Watch (UpLift)', url: 'https://meyeringn.github.io/uplift-transit/elevator-watch/', repo: 'uplift-transit', docs: 'https://github.com/meyeringn/uplift-transit#real-septa-outage-data-collecting-since-november-30-2026' },
     source: 'https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/outages.csv',
     transform: 'copy',
-    license: MIT('uplift-transit'),
+    license: SEPTA,
     credit: 'SEPTA elevator outage log from UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit, recorded from SEPTA\'s public elevator outage feed',
     updates: 'Whenever the logger sees an outage start, end or change wording, plus once a day.',
     primaryKey: ['outage_id', 'first_seen_utc'],
@@ -84,7 +86,7 @@ export const DATASETS = [
     tool: { name: 'Elevator Watch (UpLift)', url: 'https://meyeringn.github.io/uplift-transit/elevator-watch/', repo: 'uplift-transit', docs: 'https://github.com/meyeringn/uplift-transit#real-septa-outage-data-collecting-since-november-30-2026' },
     source: 'https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/coverage.csv',
     transform: 'copy',
-    license: MIT('uplift-transit'),
+    license: SEPTA,
     credit: 'SEPTA elevator outage log from UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit',
     updates: 'Once a day.',
     primaryKey: ['checked_utc'],

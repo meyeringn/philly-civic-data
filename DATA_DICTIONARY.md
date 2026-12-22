@@ -30,7 +30,7 @@ Every elevator outage seen in SEPTA's public elevator outage feed since November
 
 - **File:** [`data/septa-elevator/outages.csv`](data/septa-elevator/outages.csv) (57 rows, last changed December 21, 2026)
 - **From:** [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) · [method](https://github.com/meyeringn/uplift-transit#real-septa-outage-data-collecting-since-november-30-2026) · [source file](https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/outages.csv)
-- **License:** [MIT License](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) · **Credit:** SEPTA elevator outage log from UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit, recorded from SEPTA's public elevator outage feed
+- **License:** [SEPTA License Agreement](https://wwww.septa.org/license-agreement/) · **Credit:** SEPTA elevator outage log from UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit, recorded from SEPTA's public elevator outage feed
 - **Updates:** Whenever the logger sees an outage start, end or change wording, plus once a day.
 - **Each row is unique by:** `outage_id` + `first_seen_utc`
 
@@ -54,7 +54,7 @@ One row per daily check-in of the SEPTA elevator logger, so gaps in logging are 
 
 - **File:** [`data/septa-elevator/coverage.csv`](data/septa-elevator/coverage.csv) (19 rows, last changed December 21, 2026)
 - **From:** [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) · [method](https://github.com/meyeringn/uplift-transit#real-septa-outage-data-collecting-since-november-30-2026) · [source file](https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/coverage.csv)
-- **License:** [MIT License](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) · **Credit:** SEPTA elevator outage log from UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit
+- **License:** [SEPTA License Agreement](https://wwww.septa.org/license-agreement/) · **Credit:** SEPTA elevator outage log from UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit
 - **Updates:** Once a day.
 - **Each row is unique by:** `checked_utc`
 
