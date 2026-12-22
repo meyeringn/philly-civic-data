@@ -69,8 +69,8 @@ One row per daily check-in of the SEPTA elevator logger, so gaps in logging are 
 A 0 to 100 climate-burden score for every Philadelphia census tract, built from CDC/ATSDR Environmental Justice Index 2024 and Social Vulnerability Index 2022, ranked against U.S. tracts with residents. Higher means more burden. Tracts with too few residents have no score and say why.
 
 - **File:** [`data/climate-burden-index/tracts.csv`](data/climate-burden-index/tracts.csv) (408 rows, last changed December 11, 2026)
-- **From:** [Climate Burden Index](https://meyeringn.github.io/climate-burden-index/) · [method](https://github.com/meyeringn/climate-burden-index#readme) · [source file](https://meyeringn.github.io/climate-burden-index/data/cbi-philadelphia.json)
-- **License:** [MIT License](https://github.com/meyeringn/climate-burden-index/blob/main/LICENSE) · **Credit:** Climate Burden Index by Nico Meyering, https://meyeringn.github.io/climate-burden-index/, from CDC/ATSDR EJI 2024 and SVI 2022. Neighborhood names come from Philadelphia Neighborhoods by Abaca Labs (formerly Azavea), CC BY 4.0, via OpenDataPhilly.
+- **From:** [Climate Burden Index](https://meyeringn.github.io/dcvi/burden/) · [method](https://github.com/meyeringn/dcvi/tree/main/burden#readme) · [source file](https://meyeringn.github.io/dcvi/burden/data/cbi-philadelphia.json)
+- **License:** [MIT License](https://github.com/meyeringn/dcvi/blob/main/LICENSE) · **Credit:** Climate Burden Index by Nico Meyering, https://meyeringn.github.io/dcvi/burden/, from CDC/ATSDR EJI 2024 and SVI 2022. Neighborhood names come from Philadelphia Neighborhoods by Abaca Labs (formerly Azavea), CC BY 4.0, via OpenDataPhilly.
 - **Updates:** When the tool's data workflow rebuilds the scores from its sources.
 - **Each row is unique by:** `geoid`
 

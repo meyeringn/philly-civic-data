@@ -328,18 +328,18 @@
       "sources": [
         {
           "title": "Climate Burden Index",
-          "path": "https://meyeringn.github.io/climate-burden-index/"
+          "path": "https://meyeringn.github.io/dcvi/burden/"
         },
         {
           "title": "Source file",
-          "path": "https://meyeringn.github.io/climate-burden-index/data/cbi-philadelphia.json"
+          "path": "https://meyeringn.github.io/dcvi/burden/data/cbi-philadelphia.json"
         }
       ],
       "licenses": [
         {
           "name": "MIT",
           "title": "MIT License",
-          "path": "https://github.com/meyeringn/climate-burden-index/blob/main/LICENSE"
+          "path": "https://github.com/meyeringn/dcvi/blob/main/LICENSE"
         }
       ],
       "schema": {
