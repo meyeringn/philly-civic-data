@@ -6,7 +6,7 @@ Each dataset in `data/` keeps the license of the tool that publishes it. This re
 |---|---|---|
 | `data/open-door-index/findings.csv` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Open Door Index by Nico Meyering, https://meyeringn.github.io/open-door-index/ |
 | `data/philly-2050-scoreboard/goals.csv` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Philly 2050 Scoreboard, https://meyeringn.github.io/philly-2050-scoreboard/ |
-| `data/climate-burden-index/tracts.csv` | [MIT](https://github.com/meyeringn/climate-burden-index/blob/main/LICENSE) | Climate Burden Index by Nico Meyering, https://meyeringn.github.io/climate-burden-index/ |
+| `data/climate-burden-index/tracts.csv` | [MIT](https://github.com/meyeringn/dcvi/blob/main/LICENSE) | Climate Burden Index by Nico Meyering, https://meyeringn.github.io/dcvi/burden/ |
 | `data/dcvi/tracts.csv` | [MIT](https://github.com/meyeringn/dcvi/blob/main/LICENSE) | Disability Climate Vulnerability Index by Nico Meyering, https://github.com/meyeringn/dcvi |
 | `data/septa-elevator/outages.csv`, `coverage.csv` | [MIT](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) | UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit, recorded from SEPTA's public elevator outage feed |
 
