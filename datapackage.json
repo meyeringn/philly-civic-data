@@ -146,9 +146,9 @@
       ],
       "licenses": [
         {
-          "name": "MIT",
-          "title": "MIT License",
-          "path": "https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md"
+          "name": "SEPTA-License",
+          "title": "SEPTA License Agreement",
+          "path": "https://wwww.septa.org/license-agreement/"
         }
       ],
       "schema": {
@@ -276,9 +276,9 @@
       ],
       "licenses": [
         {
-          "name": "MIT",
-          "title": "MIT License",
-          "path": "https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md"
+          "name": "SEPTA-License",
+          "title": "SEPTA License Agreement",
+          "path": "https://wwww.septa.org/license-agreement/"
         }
       ],
       "schema": {

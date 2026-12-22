@@ -14,8 +14,8 @@
 | Dataset | Rows | Last changed | From | License |
 |---|---:|---|---|---|
 | [Open Door Index: meeting-access findings](data/open-door-index/findings.csv) | 99 | December 11, 2026 | [Open Door Index](https://meyeringn.github.io/open-door-index/) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
-| [SEPTA elevator outages log](data/septa-elevator/outages.csv) | 57 | December 21, 2026 | [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) | [MIT](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) |
-| [SEPTA elevator log: daily check-ins](data/septa-elevator/coverage.csv) | 19 | December 21, 2026 | [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) | [MIT](https://github.com/meyeringn/uplift-transit/blob/main/LICENSE.md) |
+| [SEPTA elevator outages log](data/septa-elevator/outages.csv) | 57 | December 21, 2026 | [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) | [SEPTA-License](https://wwww.septa.org/license-agreement/) |
+| [SEPTA elevator log: daily check-ins](data/septa-elevator/coverage.csv) | 19 | December 21, 2026 | [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) | [SEPTA-License](https://wwww.septa.org/license-agreement/) |
 | [Climate Burden Index: Philadelphia census tracts](data/climate-burden-index/tracts.csv) | 408 | December 11, 2026 | [Climate Burden Index](https://meyeringn.github.io/dcvi/burden/) | [MIT](https://github.com/meyeringn/dcvi/blob/main/LICENSE) |
 | [Disability Climate Vulnerability Index: Philadelphia census tracts](data/dcvi/tracts.csv) | 408 | December 11, 2026 | [DCVI](https://meyeringn.github.io/dcvi/) | [MIT](https://github.com/meyeringn/dcvi/blob/main/LICENSE) |
 | [Philly 2050 Scoreboard: City climate goals](data/philly-2050-scoreboard/goals.csv) | 14 | December 11, 2026 | [Philly 2050 Scoreboard](https://meyeringn.github.io/philly-2050-scoreboard/) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -33,7 +33,7 @@ Every column is explained in the **[data dictionary](DATA_DICTIONARY.md)**. **[`
 
 ## Credit and licenses
 
-Each dataset keeps the license of the tool it comes from (CC BY 4.0 or MIT, listed above and in [LICENSE-DATA.md](LICENSE-DATA.md)). Please credit the source tool as shown in the data dictionary, and say if you changed the data. The sources each tool cites belong to their publishers. The code in this repo is MIT licensed ([LICENSE](LICENSE)).
+Each dataset lists its license above and in [LICENSE-DATA.md](LICENSE-DATA.md): CC BY 4.0, MIT, or SEPTA's license agreement for the elevator data. Please credit the source tool as shown in the data dictionary, and say if you changed the data. The sources each tool cites belong to their publishers. The code in this repo is MIT licensed ([LICENSE](LICENSE)).
 
 To cite the collection, use **Cite this repository** on GitHub (from [`CITATION.cff`](CITATION.cff)).
 
