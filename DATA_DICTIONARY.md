@@ -28,7 +28,7 @@ Whether City Council and ten Philadelphia city boards document nine practices th
 
 Every elevator outage seen in SEPTA's public elevator outage feed since November 30, 2026, which keeps no history of its own. One row per outage. Times are UTC. Checks run hours apart, not continuously, so the true start and end of an outage fall between the times recorded.
 
-- **File:** [`data/septa-elevator/outages.csv`](data/septa-elevator/outages.csv) (60 rows, last changed December 23, 2026)
+- **File:** [`data/septa-elevator/outages.csv`](data/septa-elevator/outages.csv) (64 rows, last changed December 24, 2026)
 - **From:** [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) · [method](https://github.com/meyeringn/uplift-transit#real-septa-outage-data-collecting-since-november-30-2026) · [source file](https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/outages.csv)
 - **License:** [SEPTA License Agreement](https://wwww.septa.org/license-agreement/) · **Credit:** SEPTA elevator outage log from UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit, recorded from SEPTA's public elevator outage feed
 - **Updates:** Whenever the logger sees an outage start, end or change wording, plus once a day.
@@ -52,7 +52,7 @@ Every elevator outage seen in SEPTA's public elevator outage feed since November
 
 One row per daily check-in of the SEPTA elevator logger, so gaps in logging are visible. Read with the outages log.
 
-- **File:** [`data/septa-elevator/coverage.csv`](data/septa-elevator/coverage.csv) (20 rows, last changed December 23, 2026)
+- **File:** [`data/septa-elevator/coverage.csv`](data/septa-elevator/coverage.csv) (21 rows, last changed December 24, 2026)
 - **From:** [Elevator Watch (UpLift)](https://meyeringn.github.io/uplift-transit/elevator-watch/) · [method](https://github.com/meyeringn/uplift-transit#real-septa-outage-data-collecting-since-november-30-2026) · [source file](https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/coverage.csv)
 - **License:** [SEPTA License Agreement](https://wwww.septa.org/license-agreement/) · **Credit:** SEPTA elevator outage log from UpLift by Nico Meyering, https://github.com/meyeringn/uplift-transit
 - **Updates:** Once a day.
