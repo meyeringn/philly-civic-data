@@ -6,26 +6,26 @@
       "bytes": 25379,
       "sha256": "e554fe153477e2e3e6771f1058acb2b382ffc027ee5c48fa3e8b6d399e0d4001",
       "source": "https://meyeringn.github.io/open-door-index/data/open-door-index.csv",
-      "checked_utc": "2026-12-26T16:39:53Z",
+      "checked_utc": "2026-12-27T17:07:11Z",
       "changed_utc": "2026-12-11T11:55:13Z"
     },
     "septa-elevator-outages": {
       "file": "data/septa-elevator/outages.csv",
       "rows": 64,
-      "bytes": 19178,
-      "sha256": "2cc365cf14a1a0c76ca571dfb98c15f4b8fa0bd9285ef474c6ef4ed9c0b0560d",
+      "bytes": 19322,
+      "sha256": "203316b61488b88981659e2aa548b059f94cb908c613c6c742a4b4b95b35b50f",
       "source": "https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/outages.csv",
-      "checked_utc": "2026-12-26T16:39:53Z",
-      "changed_utc": "2026-12-26T16:39:53Z"
+      "checked_utc": "2026-12-27T17:07:11Z",
+      "changed_utc": "2026-12-27T17:07:11Z"
     },
     "septa-elevator-coverage": {
       "file": "data/septa-elevator/coverage.csv",
-      "rows": 23,
-      "bytes": 1037,
-      "sha256": "011cfc7968c569a9291d4894aa294462e2e207066650c6057e6e1b7234a111f8",
+      "rows": 24,
+      "bytes": 1080,
+      "sha256": "01f5877ee28efc491a886dd581617d4c86c373a86122ec8a612f93ca0d2c158f",
       "source": "https://raw.githubusercontent.com/meyeringn/uplift-transit/main/data/septa-elevator/coverage.csv",
-      "checked_utc": "2026-12-26T16:39:53Z",
-      "changed_utc": "2026-12-26T16:39:53Z"
+      "checked_utc": "2026-12-27T17:07:11Z",
+      "changed_utc": "2026-12-27T17:07:11Z"
     },
     "climate-burden-index": {
       "file": "data/climate-burden-index/tracts.csv",
@@ -33,7 +33,7 @@
       "bytes": 51070,
       "sha256": "8d1b4352c69f7adfcf7ed98322cc133d34f710d4d556018b568b32c819f36825",
       "source": "https://meyeringn.github.io/dcvi/burden/data/cbi-philadelphia.json",
-      "checked_utc": "2026-12-26T16:39:53Z",
+      "checked_utc": "2026-12-27T17:07:11Z",
       "changed_utc": "2026-12-11T11:55:13Z"
     },
     "dcvi": {
@@ -42,7 +42,7 @@
       "bytes": 63300,
       "sha256": "256633ff5e8619448bcf7653fd0b5c4a1eced8bda6b0f284f0985267c9e88d1d",
       "source": "https://meyeringn.github.io/dcvi/data/dcvi-philadelphia.csv",
-      "checked_utc": "2026-12-26T16:39:53Z",
+      "checked_utc": "2026-12-27T17:07:11Z",
       "changed_utc": "2026-12-11T11:55:13Z"
     },
     "philly-2050-scoreboard": {
@@ -51,9 +51,9 @@
       "bytes": 7739,
       "sha256": "73b77f77b2b14faf2130441bccb8af97a3be963c83be641b193353a8e96efb38",
       "source": "https://meyeringn.github.io/philly-2050-scoreboard/data/scoreboard.csv",
-      "checked_utc": "2026-12-26T16:39:53Z",
+      "checked_utc": "2026-12-27T17:07:11Z",
       "changed_utc": "2026-12-11T11:55:13Z"
     }
   },
-  "checked_utc": "2026-12-26T16:39:53Z"
+  "checked_utc": "2026-12-27T17:07:11Z"
 }
